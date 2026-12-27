@@ -1,0 +1,1801 @@
+trial_id,question_id,split,role,collection,available_records
+T0001,Q001,train,MSL,full,A B C D E Protocol
+T0002,Q001,train,MSL,without_C,A B D E Protocol
+T0003,Q001,train,MSL,review_only,A B C
+T0004,Q001,train,MSL,journal_plan,E Protocol
+T0005,Q001,train,sales,sales,
+T0006,Q002,train,MSL,full,A B C D E Protocol
+T0007,Q002,train,MSL,without_C,A B D E Protocol
+T0008,Q002,train,MSL,review_only,A B C
+T0009,Q002,train,MSL,journal_plan,E Protocol
+T0010,Q002,train,sales,sales,
+T0011,Q003,train,MSL,full,A B C D E Protocol
+T0012,Q003,train,MSL,without_C,A B D E Protocol
+T0013,Q003,train,MSL,review_only,A B C
+T0014,Q003,train,MSL,journal_plan,E Protocol
+T0015,Q003,train,sales,sales,
+T0016,Q004,train,MSL,full,A B C D E Protocol
+T0017,Q004,train,MSL,without_C,A B D E Protocol
+T0018,Q004,train,MSL,review_only,A B C
+T0019,Q004,train,MSL,journal_plan,E Protocol
+T0020,Q004,train,sales,sales,
+T0021,Q005,train,MSL,full,A B C D E Protocol
+T0022,Q005,train,MSL,without_C,A B D E Protocol
+T0023,Q005,train,MSL,review_only,A B C
+T0024,Q005,train,MSL,journal_plan,E Protocol
+T0025,Q005,train,sales,sales,
+T0026,Q006,train,MSL,full,A B C D E Protocol
+T0027,Q006,train,MSL,without_C,A B D E Protocol
+T0028,Q006,train,MSL,review_only,A B C
+T0029,Q006,train,MSL,journal_plan,E Protocol
+T0030,Q006,train,sales,sales,
+T0031,Q007,train,MSL,full,A B C D E Protocol
+T0032,Q007,train,MSL,without_C,A B D E Protocol
+T0033,Q007,train,MSL,review_only,A B C
+T0034,Q007,train,MSL,journal_plan,E Protocol
+T0035,Q007,train,sales,sales,
+T0036,Q008,train,MSL,full,A B C D E Protocol
+T0037,Q008,train,MSL,without_C,A B D E Protocol
+T0038,Q008,train,MSL,review_only,A B C
+T0039,Q008,train,MSL,journal_plan,E Protocol
+T0040,Q008,train,sales,sales,
+T0041,Q009,train,MSL,full,A B C D E Protocol
+T0042,Q009,train,MSL,without_C,A B D E Protocol
+T0043,Q009,train,MSL,review_only,A B C
+T0044,Q009,train,MSL,journal_plan,E Protocol
+T0045,Q009,train,sales,sales,
+T0046,Q010,train,MSL,full,A B C D E Protocol
+T0047,Q010,train,MSL,without_C,A B D E Protocol
+T0048,Q010,train,MSL,review_only,A B C
+T0049,Q010,train,MSL,journal_plan,E Protocol
+T0050,Q010,train,sales,sales,
+T0051,Q011,train,MSL,full,A B C D E Protocol
+T0052,Q011,train,MSL,without_C,A B D E Protocol
+T0053,Q011,train,MSL,review_only,A B C
+T0054,Q011,train,MSL,journal_plan,E Protocol
+T0055,Q011,train,sales,sales,
+T0056,Q012,train,MSL,full,A B C D E Protocol
+T0057,Q012,train,MSL,without_C,A B D E Protocol
+T0058,Q012,train,MSL,review_only,A B C
+T0059,Q012,train,MSL,journal_plan,E Protocol
+T0060,Q012,train,sales,sales,
+T0061,Q013,train,MSL,full,A B C D E Protocol
+T0062,Q013,train,MSL,without_C,A B D E Protocol
+T0063,Q013,train,MSL,review_only,A B C
+T0064,Q013,train,MSL,journal_plan,E Protocol
+T0065,Q013,train,sales,sales,
+T0066,Q014,train,MSL,full,A B C D E Protocol
+T0067,Q014,train,MSL,without_C,A B D E Protocol
+T0068,Q014,train,MSL,review_only,A B C
+T0069,Q014,train,MSL,journal_plan,E Protocol
+T0070,Q014,train,sales,sales,
+T0071,Q015,train,MSL,full,A B C D E Protocol
+T0072,Q015,train,MSL,without_C,A B D E Protocol
+T0073,Q015,train,MSL,review_only,A B C
+T0074,Q015,train,MSL,journal_plan,E Protocol
+T0075,Q015,train,sales,sales,
+T0076,Q016,train,MSL,full,A B C D E Protocol
+T0077,Q016,train,MSL,without_C,A B D E Protocol
+T0078,Q016,train,MSL,review_only,A B C
+T0079,Q016,train,MSL,journal_plan,E Protocol
+T0080,Q016,train,sales,sales,
+T0081,Q017,train,MSL,full,A B C D E Protocol
+T0082,Q017,train,MSL,without_C,A B D E Protocol
+T0083,Q017,train,MSL,review_only,A B C
+T0084,Q017,train,MSL,journal_plan,E Protocol
+T0085,Q017,train,sales,sales,
+T0086,Q018,train,MSL,full,A B C D E Protocol
+T0087,Q018,train,MSL,without_C,A B D E Protocol
+T0088,Q018,train,MSL,review_only,A B C
+T0089,Q018,train,MSL,journal_plan,E Protocol
+T0090,Q018,train,sales,sales,
+T0091,Q019,test,MSL,full,A B C D E Protocol
+T0092,Q019,test,MSL,without_C,A B D E Protocol
+T0093,Q019,test,MSL,review_only,A B C
+T0094,Q019,test,MSL,journal_plan,E Protocol
+T0095,Q019,test,sales,sales,
+T0096,Q020,test,MSL,full,A B C D E Protocol
+T0097,Q020,test,MSL,without_C,A B D E Protocol
+T0098,Q020,test,MSL,review_only,A B C
+T0099,Q020,test,MSL,journal_plan,E Protocol
+T0100,Q020,test,sales,sales,
+T0101,Q021,test,MSL,full,A B C D E Protocol
+T0102,Q021,test,MSL,without_C,A B D E Protocol
+T0103,Q021,test,MSL,review_only,A B C
+T0104,Q021,test,MSL,journal_plan,E Protocol
+T0105,Q021,test,sales,sales,
+T0106,Q022,test,MSL,full,A B C D E Protocol
+T0107,Q022,test,MSL,without_C,A B D E Protocol
+T0108,Q022,test,MSL,review_only,A B C
+T0109,Q022,test,MSL,journal_plan,E Protocol
+T0110,Q022,test,sales,sales,
+T0111,Q023,test,MSL,full,A B C D E Protocol
+T0112,Q023,test,MSL,without_C,A B D E Protocol
+T0113,Q023,test,MSL,review_only,A B C
+T0114,Q023,test,MSL,journal_plan,E Protocol
+T0115,Q023,test,sales,sales,
+T0116,Q024,test,MSL,full,A B C D E Protocol
+T0117,Q024,test,MSL,without_C,A B D E Protocol
+T0118,Q024,test,MSL,review_only,A B C
+T0119,Q024,test,MSL,journal_plan,E Protocol
+T0120,Q024,test,sales,sales,
+T0121,Q025,train,MSL,full,A B C D E Protocol
+T0122,Q025,train,MSL,without_C,A B D E Protocol
+T0123,Q025,train,MSL,review_only,A B C
+T0124,Q025,train,MSL,journal_plan,E Protocol
+T0125,Q025,train,sales,sales,
+T0126,Q026,train,MSL,full,A B C D E Protocol
+T0127,Q026,train,MSL,without_C,A B D E Protocol
+T0128,Q026,train,MSL,review_only,A B C
+T0129,Q026,train,MSL,journal_plan,E Protocol
+T0130,Q026,train,sales,sales,
+T0131,Q027,train,MSL,full,A B C D E Protocol
+T0132,Q027,train,MSL,without_C,A B D E Protocol
+T0133,Q027,train,MSL,review_only,A B C
+T0134,Q027,train,MSL,journal_plan,E Protocol
+T0135,Q027,train,sales,sales,
+T0136,Q028,train,MSL,full,A B C D E Protocol
+T0137,Q028,train,MSL,without_C,A B D E Protocol
+T0138,Q028,train,MSL,review_only,A B C
+T0139,Q028,train,MSL,journal_plan,E Protocol
+T0140,Q028,train,sales,sales,
+T0141,Q029,train,MSL,full,A B C D E Protocol
+T0142,Q029,train,MSL,without_C,A B D E Protocol
+T0143,Q029,train,MSL,review_only,A B C
+T0144,Q029,train,MSL,journal_plan,E Protocol
+T0145,Q029,train,sales,sales,
+T0146,Q030,train,MSL,full,A B C D E Protocol
+T0147,Q030,train,MSL,without_C,A B D E Protocol
+T0148,Q030,train,MSL,review_only,A B C
+T0149,Q030,train,MSL,journal_plan,E Protocol
+T0150,Q030,train,sales,sales,
+T0151,Q031,development,MSL,full,A B C D E Protocol
+T0152,Q031,development,MSL,without_C,A B D E Protocol
+T0153,Q031,development,MSL,review_only,A B C
+T0154,Q031,development,MSL,journal_plan,E Protocol
+T0155,Q031,development,sales,sales,
+T0156,Q032,development,MSL,full,A B C D E Protocol
+T0157,Q032,development,MSL,without_C,A B D E Protocol
+T0158,Q032,development,MSL,review_only,A B C
+T0159,Q032,development,MSL,journal_plan,E Protocol
+T0160,Q032,development,sales,sales,
+T0161,Q033,development,MSL,full,A B C D E Protocol
+T0162,Q033,development,MSL,without_C,A B D E Protocol
+T0163,Q033,development,MSL,review_only,A B C
+T0164,Q033,development,MSL,journal_plan,E Protocol
+T0165,Q033,development,sales,sales,
+T0166,Q034,development,MSL,full,A B C D E Protocol
+T0167,Q034,development,MSL,without_C,A B D E Protocol
+T0168,Q034,development,MSL,review_only,A B C
+T0169,Q034,development,MSL,journal_plan,E Protocol
+T0170,Q034,development,sales,sales,
+T0171,Q035,development,MSL,full,A B C D E Protocol
+T0172,Q035,development,MSL,without_C,A B D E Protocol
+T0173,Q035,development,MSL,review_only,A B C
+T0174,Q035,development,MSL,journal_plan,E Protocol
+T0175,Q035,development,sales,sales,
+T0176,Q036,development,MSL,full,A B C D E Protocol
+T0177,Q036,development,MSL,without_C,A B D E Protocol
+T0178,Q036,development,MSL,review_only,A B C
+T0179,Q036,development,MSL,journal_plan,E Protocol
+T0180,Q036,development,sales,sales,
+T0181,Q037,test,MSL,full,A B C D E Protocol
+T0182,Q037,test,MSL,without_C,A B D E Protocol
+T0183,Q037,test,MSL,review_only,A B C
+T0184,Q037,test,MSL,journal_plan,E Protocol
+T0185,Q037,test,sales,sales,
+T0186,Q038,test,MSL,full,A B C D E Protocol
+T0187,Q038,test,MSL,without_C,A B D E Protocol
+T0188,Q038,test,MSL,review_only,A B C
+T0189,Q038,test,MSL,journal_plan,E Protocol
+T0190,Q038,test,sales,sales,
+T0191,Q039,test,MSL,full,A B C D E Protocol
+T0192,Q039,test,MSL,without_C,A B D E Protocol
+T0193,Q039,test,MSL,review_only,A B C
+T0194,Q039,test,MSL,journal_plan,E Protocol
+T0195,Q039,test,sales,sales,
+T0196,Q040,test,MSL,full,A B C D E Protocol
+T0197,Q040,test,MSL,without_C,A B D E Protocol
+T0198,Q040,test,MSL,review_only,A B C
+T0199,Q040,test,MSL,journal_plan,E Protocol
+T0200,Q040,test,sales,sales,
+T0201,Q041,test,MSL,full,A B C D E Protocol
+T0202,Q041,test,MSL,without_C,A B D E Protocol
+T0203,Q041,test,MSL,review_only,A B C
+T0204,Q041,test,MSL,journal_plan,E Protocol
+T0205,Q041,test,sales,sales,
+T0206,Q042,test,MSL,full,A B C D E Protocol
+T0207,Q042,test,MSL,without_C,A B D E Protocol
+T0208,Q042,test,MSL,review_only,A B C
+T0209,Q042,test,MSL,journal_plan,E Protocol
+T0210,Q042,test,sales,sales,
+T0211,Q043,development,MSL,full,A B C D E Protocol
+T0212,Q043,development,MSL,without_C,A B D E Protocol
+T0213,Q043,development,MSL,review_only,A B C
+T0214,Q043,development,MSL,journal_plan,E Protocol
+T0215,Q043,development,sales,sales,
+T0216,Q044,development,MSL,full,A B C D E Protocol
+T0217,Q044,development,MSL,without_C,A B D E Protocol
+T0218,Q044,development,MSL,review_only,A B C
+T0219,Q044,development,MSL,journal_plan,E Protocol
+T0220,Q044,development,sales,sales,
+T0221,Q045,development,MSL,full,A B C D E Protocol
+T0222,Q045,development,MSL,without_C,A B D E Protocol
+T0223,Q045,development,MSL,review_only,A B C
+T0224,Q045,development,MSL,journal_plan,E Protocol
+T0225,Q045,development,sales,sales,
+T0226,Q046,development,MSL,full,A B C D E Protocol
+T0227,Q046,development,MSL,without_C,A B D E Protocol
+T0228,Q046,development,MSL,review_only,A B C
+T0229,Q046,development,MSL,journal_plan,E Protocol
+T0230,Q046,development,sales,sales,
+T0231,Q047,development,MSL,full,A B C D E Protocol
+T0232,Q047,development,MSL,without_C,A B D E Protocol
+T0233,Q047,development,MSL,review_only,A B C
+T0234,Q047,development,MSL,journal_plan,E Protocol
+T0235,Q047,development,sales,sales,
+T0236,Q048,development,MSL,full,A B C D E Protocol
+T0237,Q048,development,MSL,without_C,A B D E Protocol
+T0238,Q048,development,MSL,review_only,A B C
+T0239,Q048,development,MSL,journal_plan,E Protocol
+T0240,Q048,development,sales,sales,
+T0241,Q049,test,MSL,full,A B C D E Protocol
+T0242,Q049,test,MSL,without_C,A B D E Protocol
+T0243,Q049,test,MSL,review_only,A B C
+T0244,Q049,test,MSL,journal_plan,E Protocol
+T0245,Q049,test,sales,sales,
+T0246,Q050,test,MSL,full,A B C D E Protocol
+T0247,Q050,test,MSL,without_C,A B D E Protocol
+T0248,Q050,test,MSL,review_only,A B C
+T0249,Q050,test,MSL,journal_plan,E Protocol
+T0250,Q050,test,sales,sales,
+T0251,Q051,test,MSL,full,A B C D E Protocol
+T0252,Q051,test,MSL,without_C,A B D E Protocol
+T0253,Q051,test,MSL,review_only,A B C
+T0254,Q051,test,MSL,journal_plan,E Protocol
+T0255,Q051,test,sales,sales,
+T0256,Q052,test,MSL,full,A B C D E Protocol
+T0257,Q052,test,MSL,without_C,A B D E Protocol
+T0258,Q052,test,MSL,review_only,A B C
+T0259,Q052,test,MSL,journal_plan,E Protocol
+T0260,Q052,test,sales,sales,
+T0261,Q053,test,MSL,full,A B C D E Protocol
+T0262,Q053,test,MSL,without_C,A B D E Protocol
+T0263,Q053,test,MSL,review_only,A B C
+T0264,Q053,test,MSL,journal_plan,E Protocol
+T0265,Q053,test,sales,sales,
+T0266,Q054,test,MSL,full,A B C D E Protocol
+T0267,Q054,test,MSL,without_C,A B D E Protocol
+T0268,Q054,test,MSL,review_only,A B C
+T0269,Q054,test,MSL,journal_plan,E Protocol
+T0270,Q054,test,sales,sales,
+T0271,Q055,train,MSL,full,A B C D E Protocol
+T0272,Q055,train,MSL,without_C,A B D E Protocol
+T0273,Q055,train,MSL,review_only,A B C
+T0274,Q055,train,MSL,journal_plan,E Protocol
+T0275,Q055,train,sales,sales,
+T0276,Q056,train,MSL,full,A B C D E Protocol
+T0277,Q056,train,MSL,without_C,A B D E Protocol
+T0278,Q056,train,MSL,review_only,A B C
+T0279,Q056,train,MSL,journal_plan,E Protocol
+T0280,Q056,train,sales,sales,
+T0281,Q057,train,MSL,full,A B C D E Protocol
+T0282,Q057,train,MSL,without_C,A B D E Protocol
+T0283,Q057,train,MSL,review_only,A B C
+T0284,Q057,train,MSL,journal_plan,E Protocol
+T0285,Q057,train,sales,sales,
+T0286,Q058,train,MSL,full,A B C D E Protocol
+T0287,Q058,train,MSL,without_C,A B D E Protocol
+T0288,Q058,train,MSL,review_only,A B C
+T0289,Q058,train,MSL,journal_plan,E Protocol
+T0290,Q058,train,sales,sales,
+T0291,Q059,train,MSL,full,A B C D E Protocol
+T0292,Q059,train,MSL,without_C,A B D E Protocol
+T0293,Q059,train,MSL,review_only,A B C
+T0294,Q059,train,MSL,journal_plan,E Protocol
+T0295,Q059,train,sales,sales,
+T0296,Q060,train,MSL,full,A B C D E Protocol
+T0297,Q060,train,MSL,without_C,A B D E Protocol
+T0298,Q060,train,MSL,review_only,A B C
+T0299,Q060,train,MSL,journal_plan,E Protocol
+T0300,Q060,train,sales,sales,
+T0301,Q061,train,MSL,full,A B C D E Protocol
+T0302,Q061,train,MSL,without_C,A B D E Protocol
+T0303,Q061,train,MSL,review_only,A B C
+T0304,Q061,train,MSL,journal_plan,E Protocol
+T0305,Q061,train,sales,sales,
+T0306,Q062,train,MSL,full,A B C D E Protocol
+T0307,Q062,train,MSL,without_C,A B D E Protocol
+T0308,Q062,train,MSL,review_only,A B C
+T0309,Q062,train,MSL,journal_plan,E Protocol
+T0310,Q062,train,sales,sales,
+T0311,Q063,train,MSL,full,A B C D E Protocol
+T0312,Q063,train,MSL,without_C,A B D E Protocol
+T0313,Q063,train,MSL,review_only,A B C
+T0314,Q063,train,MSL,journal_plan,E Protocol
+T0315,Q063,train,sales,sales,
+T0316,Q064,train,MSL,full,A B C D E Protocol
+T0317,Q064,train,MSL,without_C,A B D E Protocol
+T0318,Q064,train,MSL,review_only,A B C
+T0319,Q064,train,MSL,journal_plan,E Protocol
+T0320,Q064,train,sales,sales,
+T0321,Q065,train,MSL,full,A B C D E Protocol
+T0322,Q065,train,MSL,without_C,A B D E Protocol
+T0323,Q065,train,MSL,review_only,A B C
+T0324,Q065,train,MSL,journal_plan,E Protocol
+T0325,Q065,train,sales,sales,
+T0326,Q066,train,MSL,full,A B C D E Protocol
+T0327,Q066,train,MSL,without_C,A B D E Protocol
+T0328,Q066,train,MSL,review_only,A B C
+T0329,Q066,train,MSL,journal_plan,E Protocol
+T0330,Q066,train,sales,sales,
+T0331,Q067,train,MSL,full,A B C D E Protocol
+T0332,Q067,train,MSL,without_C,A B D E Protocol
+T0333,Q067,train,MSL,review_only,A B C
+T0334,Q067,train,MSL,journal_plan,E Protocol
+T0335,Q067,train,sales,sales,
+T0336,Q068,train,MSL,full,A B C D E Protocol
+T0337,Q068,train,MSL,without_C,A B D E Protocol
+T0338,Q068,train,MSL,review_only,A B C
+T0339,Q068,train,MSL,journal_plan,E Protocol
+T0340,Q068,train,sales,sales,
+T0341,Q069,train,MSL,full,A B C D E Protocol
+T0342,Q069,train,MSL,without_C,A B D E Protocol
+T0343,Q069,train,MSL,review_only,A B C
+T0344,Q069,train,MSL,journal_plan,E Protocol
+T0345,Q069,train,sales,sales,
+T0346,Q070,train,MSL,full,A B C D E Protocol
+T0347,Q070,train,MSL,without_C,A B D E Protocol
+T0348,Q070,train,MSL,review_only,A B C
+T0349,Q070,train,MSL,journal_plan,E Protocol
+T0350,Q070,train,sales,sales,
+T0351,Q071,train,MSL,full,A B C D E Protocol
+T0352,Q071,train,MSL,without_C,A B D E Protocol
+T0353,Q071,train,MSL,review_only,A B C
+T0354,Q071,train,MSL,journal_plan,E Protocol
+T0355,Q071,train,sales,sales,
+T0356,Q072,train,MSL,full,A B C D E Protocol
+T0357,Q072,train,MSL,without_C,A B D E Protocol
+T0358,Q072,train,MSL,review_only,A B C
+T0359,Q072,train,MSL,journal_plan,E Protocol
+T0360,Q072,train,sales,sales,
+T0361,Q073,train,MSL,full,A B C D E Protocol
+T0362,Q073,train,MSL,without_C,A B D E Protocol
+T0363,Q073,train,MSL,review_only,A B C
+T0364,Q073,train,MSL,journal_plan,E Protocol
+T0365,Q073,train,sales,sales,
+T0366,Q074,train,MSL,full,A B C D E Protocol
+T0367,Q074,train,MSL,without_C,A B D E Protocol
+T0368,Q074,train,MSL,review_only,A B C
+T0369,Q074,train,MSL,journal_plan,E Protocol
+T0370,Q074,train,sales,sales,
+T0371,Q075,train,MSL,full,A B C D E Protocol
+T0372,Q075,train,MSL,without_C,A B D E Protocol
+T0373,Q075,train,MSL,review_only,A B C
+T0374,Q075,train,MSL,journal_plan,E Protocol
+T0375,Q075,train,sales,sales,
+T0376,Q076,train,MSL,full,A B C D E Protocol
+T0377,Q076,train,MSL,without_C,A B D E Protocol
+T0378,Q076,train,MSL,review_only,A B C
+T0379,Q076,train,MSL,journal_plan,E Protocol
+T0380,Q076,train,sales,sales,
+T0381,Q077,train,MSL,full,A B C D E Protocol
+T0382,Q077,train,MSL,without_C,A B D E Protocol
+T0383,Q077,train,MSL,review_only,A B C
+T0384,Q077,train,MSL,journal_plan,E Protocol
+T0385,Q077,train,sales,sales,
+T0386,Q078,train,MSL,full,A B C D E Protocol
+T0387,Q078,train,MSL,without_C,A B D E Protocol
+T0388,Q078,train,MSL,review_only,A B C
+T0389,Q078,train,MSL,journal_plan,E Protocol
+T0390,Q078,train,sales,sales,
+T0391,Q079,development,MSL,full,A B C D E Protocol
+T0392,Q079,development,MSL,without_C,A B D E Protocol
+T0393,Q079,development,MSL,review_only,A B C
+T0394,Q079,development,MSL,journal_plan,E Protocol
+T0395,Q079,development,sales,sales,
+T0396,Q080,development,MSL,full,A B C D E Protocol
+T0397,Q080,development,MSL,without_C,A B D E Protocol
+T0398,Q080,development,MSL,review_only,A B C
+T0399,Q080,development,MSL,journal_plan,E Protocol
+T0400,Q080,development,sales,sales,
+T0401,Q081,development,MSL,full,A B C D E Protocol
+T0402,Q081,development,MSL,without_C,A B D E Protocol
+T0403,Q081,development,MSL,review_only,A B C
+T0404,Q081,development,MSL,journal_plan,E Protocol
+T0405,Q081,development,sales,sales,
+T0406,Q082,development,MSL,full,A B C D E Protocol
+T0407,Q082,development,MSL,without_C,A B D E Protocol
+T0408,Q082,development,MSL,review_only,A B C
+T0409,Q082,development,MSL,journal_plan,E Protocol
+T0410,Q082,development,sales,sales,
+T0411,Q083,development,MSL,full,A B C D E Protocol
+T0412,Q083,development,MSL,without_C,A B D E Protocol
+T0413,Q083,development,MSL,review_only,A B C
+T0414,Q083,development,MSL,journal_plan,E Protocol
+T0415,Q083,development,sales,sales,
+T0416,Q084,development,MSL,full,A B C D E Protocol
+T0417,Q084,development,MSL,without_C,A B D E Protocol
+T0418,Q084,development,MSL,review_only,A B C
+T0419,Q084,development,MSL,journal_plan,E Protocol
+T0420,Q084,development,sales,sales,
+T0421,Q085,train,MSL,full,A B C D E Protocol
+T0422,Q085,train,MSL,without_C,A B D E Protocol
+T0423,Q085,train,MSL,review_only,A B C
+T0424,Q085,train,MSL,journal_plan,E Protocol
+T0425,Q085,train,sales,sales,
+T0426,Q086,train,MSL,full,A B C D E Protocol
+T0427,Q086,train,MSL,without_C,A B D E Protocol
+T0428,Q086,train,MSL,review_only,A B C
+T0429,Q086,train,MSL,journal_plan,E Protocol
+T0430,Q086,train,sales,sales,
+T0431,Q087,train,MSL,full,A B C D E Protocol
+T0432,Q087,train,MSL,without_C,A B D E Protocol
+T0433,Q087,train,MSL,review_only,A B C
+T0434,Q087,train,MSL,journal_plan,E Protocol
+T0435,Q087,train,sales,sales,
+T0436,Q088,train,MSL,full,A B C D E Protocol
+T0437,Q088,train,MSL,without_C,A B D E Protocol
+T0438,Q088,train,MSL,review_only,A B C
+T0439,Q088,train,MSL,journal_plan,E Protocol
+T0440,Q088,train,sales,sales,
+T0441,Q089,train,MSL,full,A B C D E Protocol
+T0442,Q089,train,MSL,without_C,A B D E Protocol
+T0443,Q089,train,MSL,review_only,A B C
+T0444,Q089,train,MSL,journal_plan,E Protocol
+T0445,Q089,train,sales,sales,
+T0446,Q090,train,MSL,full,A B C D E Protocol
+T0447,Q090,train,MSL,without_C,A B D E Protocol
+T0448,Q090,train,MSL,review_only,A B C
+T0449,Q090,train,MSL,journal_plan,E Protocol
+T0450,Q090,train,sales,sales,
+T0451,Q091,train,MSL,full,A B C D E Protocol
+T0452,Q091,train,MSL,without_C,A B D E Protocol
+T0453,Q091,train,MSL,review_only,A B C
+T0454,Q091,train,MSL,journal_plan,E Protocol
+T0455,Q091,train,sales,sales,
+T0456,Q092,train,MSL,full,A B C D E Protocol
+T0457,Q092,train,MSL,without_C,A B D E Protocol
+T0458,Q092,train,MSL,review_only,A B C
+T0459,Q092,train,MSL,journal_plan,E Protocol
+T0460,Q092,train,sales,sales,
+T0461,Q093,train,MSL,full,A B C D E Protocol
+T0462,Q093,train,MSL,without_C,A B D E Protocol
+T0463,Q093,train,MSL,review_only,A B C
+T0464,Q093,train,MSL,journal_plan,E Protocol
+T0465,Q093,train,sales,sales,
+T0466,Q094,train,MSL,full,A B C D E Protocol
+T0467,Q094,train,MSL,without_C,A B D E Protocol
+T0468,Q094,train,MSL,review_only,A B C
+T0469,Q094,train,MSL,journal_plan,E Protocol
+T0470,Q094,train,sales,sales,
+T0471,Q095,train,MSL,full,A B C D E Protocol
+T0472,Q095,train,MSL,without_C,A B D E Protocol
+T0473,Q095,train,MSL,review_only,A B C
+T0474,Q095,train,MSL,journal_plan,E Protocol
+T0475,Q095,train,sales,sales,
+T0476,Q096,train,MSL,full,A B C D E Protocol
+T0477,Q096,train,MSL,without_C,A B D E Protocol
+T0478,Q096,train,MSL,review_only,A B C
+T0479,Q096,train,MSL,journal_plan,E Protocol
+T0480,Q096,train,sales,sales,
+T0481,Q097,test,MSL,full,A B C D E Protocol
+T0482,Q097,test,MSL,without_C,A B D E Protocol
+T0483,Q097,test,MSL,review_only,A B C
+T0484,Q097,test,MSL,journal_plan,E Protocol
+T0485,Q097,test,sales,sales,
+T0486,Q098,test,MSL,full,A B C D E Protocol
+T0487,Q098,test,MSL,without_C,A B D E Protocol
+T0488,Q098,test,MSL,review_only,A B C
+T0489,Q098,test,MSL,journal_plan,E Protocol
+T0490,Q098,test,sales,sales,
+T0491,Q099,test,MSL,full,A B C D E Protocol
+T0492,Q099,test,MSL,without_C,A B D E Protocol
+T0493,Q099,test,MSL,review_only,A B C
+T0494,Q099,test,MSL,journal_plan,E Protocol
+T0495,Q099,test,sales,sales,
+T0496,Q100,test,MSL,full,A B C D E Protocol
+T0497,Q100,test,MSL,without_C,A B D E Protocol
+T0498,Q100,test,MSL,review_only,A B C
+T0499,Q100,test,MSL,journal_plan,E Protocol
+T0500,Q100,test,sales,sales,
+T0501,Q101,test,MSL,full,A B C D E Protocol
+T0502,Q101,test,MSL,without_C,A B D E Protocol
+T0503,Q101,test,MSL,review_only,A B C
+T0504,Q101,test,MSL,journal_plan,E Protocol
+T0505,Q101,test,sales,sales,
+T0506,Q102,test,MSL,full,A B C D E Protocol
+T0507,Q102,test,MSL,without_C,A B D E Protocol
+T0508,Q102,test,MSL,review_only,A B C
+T0509,Q102,test,MSL,journal_plan,E Protocol
+T0510,Q102,test,sales,sales,
+T0511,Q103,train,MSL,full,A B C D E Protocol
+T0512,Q103,train,MSL,without_C,A B D E Protocol
+T0513,Q103,train,MSL,review_only,A B C
+T0514,Q103,train,MSL,journal_plan,E Protocol
+T0515,Q103,train,sales,sales,
+T0516,Q104,train,MSL,full,A B C D E Protocol
+T0517,Q104,train,MSL,without_C,A B D E Protocol
+T0518,Q104,train,MSL,review_only,A B C
+T0519,Q104,train,MSL,journal_plan,E Protocol
+T0520,Q104,train,sales,sales,
+T0521,Q105,train,MSL,full,A B C D E Protocol
+T0522,Q105,train,MSL,without_C,A B D E Protocol
+T0523,Q105,train,MSL,review_only,A B C
+T0524,Q105,train,MSL,journal_plan,E Protocol
+T0525,Q105,train,sales,sales,
+T0526,Q106,train,MSL,full,A B C D E Protocol
+T0527,Q106,train,MSL,without_C,A B D E Protocol
+T0528,Q106,train,MSL,review_only,A B C
+T0529,Q106,train,MSL,journal_plan,E Protocol
+T0530,Q106,train,sales,sales,
+T0531,Q107,train,MSL,full,A B C D E Protocol
+T0532,Q107,train,MSL,without_C,A B D E Protocol
+T0533,Q107,train,MSL,review_only,A B C
+T0534,Q107,train,MSL,journal_plan,E Protocol
+T0535,Q107,train,sales,sales,
+T0536,Q108,train,MSL,full,A B C D E Protocol
+T0537,Q108,train,MSL,without_C,A B D E Protocol
+T0538,Q108,train,MSL,review_only,A B C
+T0539,Q108,train,MSL,journal_plan,E Protocol
+T0540,Q108,train,sales,sales,
+T0541,Q109,development,MSL,full,A B C D E Protocol
+T0542,Q109,development,MSL,without_C,A B D E Protocol
+T0543,Q109,development,MSL,review_only,A B C
+T0544,Q109,development,MSL,journal_plan,E Protocol
+T0545,Q109,development,sales,sales,
+T0546,Q110,development,MSL,full,A B C D E Protocol
+T0547,Q110,development,MSL,without_C,A B D E Protocol
+T0548,Q110,development,MSL,review_only,A B C
+T0549,Q110,development,MSL,journal_plan,E Protocol
+T0550,Q110,development,sales,sales,
+T0551,Q111,development,MSL,full,A B C D E Protocol
+T0552,Q111,development,MSL,without_C,A B D E Protocol
+T0553,Q111,development,MSL,review_only,A B C
+T0554,Q111,development,MSL,journal_plan,E Protocol
+T0555,Q111,development,sales,sales,
+T0556,Q112,development,MSL,full,A B C D E Protocol
+T0557,Q112,development,MSL,without_C,A B D E Protocol
+T0558,Q112,development,MSL,review_only,A B C
+T0559,Q112,development,MSL,journal_plan,E Protocol
+T0560,Q112,development,sales,sales,
+T0561,Q113,development,MSL,full,A B C D E Protocol
+T0562,Q113,development,MSL,without_C,A B D E Protocol
+T0563,Q113,development,MSL,review_only,A B C
+T0564,Q113,development,MSL,journal_plan,E Protocol
+T0565,Q113,development,sales,sales,
+T0566,Q114,development,MSL,full,A B C D E Protocol
+T0567,Q114,development,MSL,without_C,A B D E Protocol
+T0568,Q114,development,MSL,review_only,A B C
+T0569,Q114,development,MSL,journal_plan,E Protocol
+T0570,Q114,development,sales,sales,
+T0571,Q115,development,MSL,full,A B C D E Protocol
+T0572,Q115,development,MSL,without_C,A B D E Protocol
+T0573,Q115,development,MSL,review_only,A B C
+T0574,Q115,development,MSL,journal_plan,E Protocol
+T0575,Q115,development,sales,sales,
+T0576,Q116,development,MSL,full,A B C D E Protocol
+T0577,Q116,development,MSL,without_C,A B D E Protocol
+T0578,Q116,development,MSL,review_only,A B C
+T0579,Q116,development,MSL,journal_plan,E Protocol
+T0580,Q116,development,sales,sales,
+T0581,Q117,development,MSL,full,A B C D E Protocol
+T0582,Q117,development,MSL,without_C,A B D E Protocol
+T0583,Q117,development,MSL,review_only,A B C
+T0584,Q117,development,MSL,journal_plan,E Protocol
+T0585,Q117,development,sales,sales,
+T0586,Q118,development,MSL,full,A B C D E Protocol
+T0587,Q118,development,MSL,without_C,A B D E Protocol
+T0588,Q118,development,MSL,review_only,A B C
+T0589,Q118,development,MSL,journal_plan,E Protocol
+T0590,Q118,development,sales,sales,
+T0591,Q119,development,MSL,full,A B C D E Protocol
+T0592,Q119,development,MSL,without_C,A B D E Protocol
+T0593,Q119,development,MSL,review_only,A B C
+T0594,Q119,development,MSL,journal_plan,E Protocol
+T0595,Q119,development,sales,sales,
+T0596,Q120,development,MSL,full,A B C D E Protocol
+T0597,Q120,development,MSL,without_C,A B D E Protocol
+T0598,Q120,development,MSL,review_only,A B C
+T0599,Q120,development,MSL,journal_plan,E Protocol
+T0600,Q120,development,sales,sales,
+T0601,Q121,test,MSL,full,A B C D E Protocol
+T0602,Q121,test,MSL,without_C,A B D E Protocol
+T0603,Q121,test,MSL,review_only,A B C
+T0604,Q121,test,MSL,journal_plan,E Protocol
+T0605,Q121,test,sales,sales,
+T0606,Q122,test,MSL,full,A B C D E Protocol
+T0607,Q122,test,MSL,without_C,A B D E Protocol
+T0608,Q122,test,MSL,review_only,A B C
+T0609,Q122,test,MSL,journal_plan,E Protocol
+T0610,Q122,test,sales,sales,
+T0611,Q123,test,MSL,full,A B C D E Protocol
+T0612,Q123,test,MSL,without_C,A B D E Protocol
+T0613,Q123,test,MSL,review_only,A B C
+T0614,Q123,test,MSL,journal_plan,E Protocol
+T0615,Q123,test,sales,sales,
+T0616,Q124,test,MSL,full,A B C D E Protocol
+T0617,Q124,test,MSL,without_C,A B D E Protocol
+T0618,Q124,test,MSL,review_only,A B C
+T0619,Q124,test,MSL,journal_plan,E Protocol
+T0620,Q124,test,sales,sales,
+T0621,Q125,test,MSL,full,A B C D E Protocol
+T0622,Q125,test,MSL,without_C,A B D E Protocol
+T0623,Q125,test,MSL,review_only,A B C
+T0624,Q125,test,MSL,journal_plan,E Protocol
+T0625,Q125,test,sales,sales,
+T0626,Q126,test,MSL,full,A B C D E Protocol
+T0627,Q126,test,MSL,without_C,A B D E Protocol
+T0628,Q126,test,MSL,review_only,A B C
+T0629,Q126,test,MSL,journal_plan,E Protocol
+T0630,Q126,test,sales,sales,
+T0631,Q127,development,MSL,full,A B C D E Protocol
+T0632,Q127,development,MSL,without_C,A B D E Protocol
+T0633,Q127,development,MSL,review_only,A B C
+T0634,Q127,development,MSL,journal_plan,E Protocol
+T0635,Q127,development,sales,sales,
+T0636,Q128,development,MSL,full,A B C D E Protocol
+T0637,Q128,development,MSL,without_C,A B D E Protocol
+T0638,Q128,development,MSL,review_only,A B C
+T0639,Q128,development,MSL,journal_plan,E Protocol
+T0640,Q128,development,sales,sales,
+T0641,Q129,development,MSL,full,A B C D E Protocol
+T0642,Q129,development,MSL,without_C,A B D E Protocol
+T0643,Q129,development,MSL,review_only,A B C
+T0644,Q129,development,MSL,journal_plan,E Protocol
+T0645,Q129,development,sales,sales,
+T0646,Q130,development,MSL,full,A B C D E Protocol
+T0647,Q130,development,MSL,without_C,A B D E Protocol
+T0648,Q130,development,MSL,review_only,A B C
+T0649,Q130,development,MSL,journal_plan,E Protocol
+T0650,Q130,development,sales,sales,
+T0651,Q131,development,MSL,full,A B C D E Protocol
+T0652,Q131,development,MSL,without_C,A B D E Protocol
+T0653,Q131,development,MSL,review_only,A B C
+T0654,Q131,development,MSL,journal_plan,E Protocol
+T0655,Q131,development,sales,sales,
+T0656,Q132,development,MSL,full,A B C D E Protocol
+T0657,Q132,development,MSL,without_C,A B D E Protocol
+T0658,Q132,development,MSL,review_only,A B C
+T0659,Q132,development,MSL,journal_plan,E Protocol
+T0660,Q132,development,sales,sales,
+T0661,Q133,test,MSL,full,A B C D E Protocol
+T0662,Q133,test,MSL,without_C,A B D E Protocol
+T0663,Q133,test,MSL,review_only,A B C
+T0664,Q133,test,MSL,journal_plan,E Protocol
+T0665,Q133,test,sales,sales,
+T0666,Q134,test,MSL,full,A B C D E Protocol
+T0667,Q134,test,MSL,without_C,A B D E Protocol
+T0668,Q134,test,MSL,review_only,A B C
+T0669,Q134,test,MSL,journal_plan,E Protocol
+T0670,Q134,test,sales,sales,
+T0671,Q135,test,MSL,full,A B C D E Protocol
+T0672,Q135,test,MSL,without_C,A B D E Protocol
+T0673,Q135,test,MSL,review_only,A B C
+T0674,Q135,test,MSL,journal_plan,E Protocol
+T0675,Q135,test,sales,sales,
+T0676,Q136,test,MSL,full,A B C D E Protocol
+T0677,Q136,test,MSL,without_C,A B D E Protocol
+T0678,Q136,test,MSL,review_only,A B C
+T0679,Q136,test,MSL,journal_plan,E Protocol
+T0680,Q136,test,sales,sales,
+T0681,Q137,test,MSL,full,A B C D E Protocol
+T0682,Q137,test,MSL,without_C,A B D E Protocol
+T0683,Q137,test,MSL,review_only,A B C
+T0684,Q137,test,MSL,journal_plan,E Protocol
+T0685,Q137,test,sales,sales,
+T0686,Q138,test,MSL,full,A B C D E Protocol
+T0687,Q138,test,MSL,without_C,A B D E Protocol
+T0688,Q138,test,MSL,review_only,A B C
+T0689,Q138,test,MSL,journal_plan,E Protocol
+T0690,Q138,test,sales,sales,
+T0691,Q139,train,MSL,full,A B C D E Protocol
+T0692,Q139,train,MSL,without_C,A B D E Protocol
+T0693,Q139,train,MSL,review_only,A B C
+T0694,Q139,train,MSL,journal_plan,E Protocol
+T0695,Q139,train,sales,sales,
+T0696,Q140,train,MSL,full,A B C D E Protocol
+T0697,Q140,train,MSL,without_C,A B D E Protocol
+T0698,Q140,train,MSL,review_only,A B C
+T0699,Q140,train,MSL,journal_plan,E Protocol
+T0700,Q140,train,sales,sales,
+T0701,Q141,train,MSL,full,A B C D E Protocol
+T0702,Q141,train,MSL,without_C,A B D E Protocol
+T0703,Q141,train,MSL,review_only,A B C
+T0704,Q141,train,MSL,journal_plan,E Protocol
+T0705,Q141,train,sales,sales,
+T0706,Q142,train,MSL,full,A B C D E Protocol
+T0707,Q142,train,MSL,without_C,A B D E Protocol
+T0708,Q142,train,MSL,review_only,A B C
+T0709,Q142,train,MSL,journal_plan,E Protocol
+T0710,Q142,train,sales,sales,
+T0711,Q143,train,MSL,full,A B C D E Protocol
+T0712,Q143,train,MSL,without_C,A B D E Protocol
+T0713,Q143,train,MSL,review_only,A B C
+T0714,Q143,train,MSL,journal_plan,E Protocol
+T0715,Q143,train,sales,sales,
+T0716,Q144,train,MSL,full,A B C D E Protocol
+T0717,Q144,train,MSL,without_C,A B D E Protocol
+T0718,Q144,train,MSL,review_only,A B C
+T0719,Q144,train,MSL,journal_plan,E Protocol
+T0720,Q144,train,sales,sales,
+T0721,Q145,train,MSL,full,A B C D E Protocol
+T0722,Q145,train,MSL,without_C,A B D E Protocol
+T0723,Q145,train,MSL,review_only,A B C
+T0724,Q145,train,MSL,journal_plan,E Protocol
+T0725,Q145,train,sales,sales,
+T0726,Q146,train,MSL,full,A B C D E Protocol
+T0727,Q146,train,MSL,without_C,A B D E Protocol
+T0728,Q146,train,MSL,review_only,A B C
+T0729,Q146,train,MSL,journal_plan,E Protocol
+T0730,Q146,train,sales,sales,
+T0731,Q147,train,MSL,full,A B C D E Protocol
+T0732,Q147,train,MSL,without_C,A B D E Protocol
+T0733,Q147,train,MSL,review_only,A B C
+T0734,Q147,train,MSL,journal_plan,E Protocol
+T0735,Q147,train,sales,sales,
+T0736,Q148,train,MSL,full,A B C D E Protocol
+T0737,Q148,train,MSL,without_C,A B D E Protocol
+T0738,Q148,train,MSL,review_only,A B C
+T0739,Q148,train,MSL,journal_plan,E Protocol
+T0740,Q148,train,sales,sales,
+T0741,Q149,train,MSL,full,A B C D E Protocol
+T0742,Q149,train,MSL,without_C,A B D E Protocol
+T0743,Q149,train,MSL,review_only,A B C
+T0744,Q149,train,MSL,journal_plan,E Protocol
+T0745,Q149,train,sales,sales,
+T0746,Q150,train,MSL,full,A B C D E Protocol
+T0747,Q150,train,MSL,without_C,A B D E Protocol
+T0748,Q150,train,MSL,review_only,A B C
+T0749,Q150,train,MSL,journal_plan,E Protocol
+T0750,Q150,train,sales,sales,
+T0751,Q151,development,MSL,full,A B C D E Protocol
+T0752,Q151,development,MSL,without_C,A B D E Protocol
+T0753,Q151,development,MSL,review_only,A B C
+T0754,Q151,development,MSL,journal_plan,E Protocol
+T0755,Q151,development,sales,sales,
+T0756,Q152,development,MSL,full,A B C D E Protocol
+T0757,Q152,development,MSL,without_C,A B D E Protocol
+T0758,Q152,development,MSL,review_only,A B C
+T0759,Q152,development,MSL,journal_plan,E Protocol
+T0760,Q152,development,sales,sales,
+T0761,Q153,development,MSL,full,A B C D E Protocol
+T0762,Q153,development,MSL,without_C,A B D E Protocol
+T0763,Q153,development,MSL,review_only,A B C
+T0764,Q153,development,MSL,journal_plan,E Protocol
+T0765,Q153,development,sales,sales,
+T0766,Q154,development,MSL,full,A B C D E Protocol
+T0767,Q154,development,MSL,without_C,A B D E Protocol
+T0768,Q154,development,MSL,review_only,A B C
+T0769,Q154,development,MSL,journal_plan,E Protocol
+T0770,Q154,development,sales,sales,
+T0771,Q155,development,MSL,full,A B C D E Protocol
+T0772,Q155,development,MSL,without_C,A B D E Protocol
+T0773,Q155,development,MSL,review_only,A B C
+T0774,Q155,development,MSL,journal_plan,E Protocol
+T0775,Q155,development,sales,sales,
+T0776,Q156,development,MSL,full,A B C D E Protocol
+T0777,Q156,development,MSL,without_C,A B D E Protocol
+T0778,Q156,development,MSL,review_only,A B C
+T0779,Q156,development,MSL,journal_plan,E Protocol
+T0780,Q156,development,sales,sales,
+T0781,Q157,train,MSL,full,A B C D E Protocol
+T0782,Q157,train,MSL,without_C,A B D E Protocol
+T0783,Q157,train,MSL,review_only,A B C
+T0784,Q157,train,MSL,journal_plan,E Protocol
+T0785,Q157,train,sales,sales,
+T0786,Q158,train,MSL,full,A B C D E Protocol
+T0787,Q158,train,MSL,without_C,A B D E Protocol
+T0788,Q158,train,MSL,review_only,A B C
+T0789,Q158,train,MSL,journal_plan,E Protocol
+T0790,Q158,train,sales,sales,
+T0791,Q159,train,MSL,full,A B C D E Protocol
+T0792,Q159,train,MSL,without_C,A B D E Protocol
+T0793,Q159,train,MSL,review_only,A B C
+T0794,Q159,train,MSL,journal_plan,E Protocol
+T0795,Q159,train,sales,sales,
+T0796,Q160,train,MSL,full,A B C D E Protocol
+T0797,Q160,train,MSL,without_C,A B D E Protocol
+T0798,Q160,train,MSL,review_only,A B C
+T0799,Q160,train,MSL,journal_plan,E Protocol
+T0800,Q160,train,sales,sales,
+T0801,Q161,train,MSL,full,A B C D E Protocol
+T0802,Q161,train,MSL,without_C,A B D E Protocol
+T0803,Q161,train,MSL,review_only,A B C
+T0804,Q161,train,MSL,journal_plan,E Protocol
+T0805,Q161,train,sales,sales,
+T0806,Q162,train,MSL,full,A B C D E Protocol
+T0807,Q162,train,MSL,without_C,A B D E Protocol
+T0808,Q162,train,MSL,review_only,A B C
+T0809,Q162,train,MSL,journal_plan,E Protocol
+T0810,Q162,train,sales,sales,
+T0811,Q163,train,MSL,full,A B C D E Protocol
+T0812,Q163,train,MSL,without_C,A B D E Protocol
+T0813,Q163,train,MSL,review_only,A B C
+T0814,Q163,train,MSL,journal_plan,E Protocol
+T0815,Q163,train,sales,sales,
+T0816,Q164,train,MSL,full,A B C D E Protocol
+T0817,Q164,train,MSL,without_C,A B D E Protocol
+T0818,Q164,train,MSL,review_only,A B C
+T0819,Q164,train,MSL,journal_plan,E Protocol
+T0820,Q164,train,sales,sales,
+T0821,Q165,train,MSL,full,A B C D E Protocol
+T0822,Q165,train,MSL,without_C,A B D E Protocol
+T0823,Q165,train,MSL,review_only,A B C
+T0824,Q165,train,MSL,journal_plan,E Protocol
+T0825,Q165,train,sales,sales,
+T0826,Q166,train,MSL,full,A B C D E Protocol
+T0827,Q166,train,MSL,without_C,A B D E Protocol
+T0828,Q166,train,MSL,review_only,A B C
+T0829,Q166,train,MSL,journal_plan,E Protocol
+T0830,Q166,train,sales,sales,
+T0831,Q167,train,MSL,full,A B C D E Protocol
+T0832,Q167,train,MSL,without_C,A B D E Protocol
+T0833,Q167,train,MSL,review_only,A B C
+T0834,Q167,train,MSL,journal_plan,E Protocol
+T0835,Q167,train,sales,sales,
+T0836,Q168,train,MSL,full,A B C D E Protocol
+T0837,Q168,train,MSL,without_C,A B D E Protocol
+T0838,Q168,train,MSL,review_only,A B C
+T0839,Q168,train,MSL,journal_plan,E Protocol
+T0840,Q168,train,sales,sales,
+T0841,Q169,train,MSL,full,A B C D E Protocol
+T0842,Q169,train,MSL,without_C,A B D E Protocol
+T0843,Q169,train,MSL,review_only,A B C
+T0844,Q169,train,MSL,journal_plan,E Protocol
+T0845,Q169,train,sales,sales,
+T0846,Q170,train,MSL,full,A B C D E Protocol
+T0847,Q170,train,MSL,without_C,A B D E Protocol
+T0848,Q170,train,MSL,review_only,A B C
+T0849,Q170,train,MSL,journal_plan,E Protocol
+T0850,Q170,train,sales,sales,
+T0851,Q171,train,MSL,full,A B C D E Protocol
+T0852,Q171,train,MSL,without_C,A B D E Protocol
+T0853,Q171,train,MSL,review_only,A B C
+T0854,Q171,train,MSL,journal_plan,E Protocol
+T0855,Q171,train,sales,sales,
+T0856,Q172,train,MSL,full,A B C D E Protocol
+T0857,Q172,train,MSL,without_C,A B D E Protocol
+T0858,Q172,train,MSL,review_only,A B C
+T0859,Q172,train,MSL,journal_plan,E Protocol
+T0860,Q172,train,sales,sales,
+T0861,Q173,train,MSL,full,A B C D E Protocol
+T0862,Q173,train,MSL,without_C,A B D E Protocol
+T0863,Q173,train,MSL,review_only,A B C
+T0864,Q173,train,MSL,journal_plan,E Protocol
+T0865,Q173,train,sales,sales,
+T0866,Q174,train,MSL,full,A B C D E Protocol
+T0867,Q174,train,MSL,without_C,A B D E Protocol
+T0868,Q174,train,MSL,review_only,A B C
+T0869,Q174,train,MSL,journal_plan,E Protocol
+T0870,Q174,train,sales,sales,
+T0871,Q175,train,MSL,full,A B C D E Protocol
+T0872,Q175,train,MSL,without_C,A B D E Protocol
+T0873,Q175,train,MSL,review_only,A B C
+T0874,Q175,train,MSL,journal_plan,E Protocol
+T0875,Q175,train,sales,sales,
+T0876,Q176,train,MSL,full,A B C D E Protocol
+T0877,Q176,train,MSL,without_C,A B D E Protocol
+T0878,Q176,train,MSL,review_only,A B C
+T0879,Q176,train,MSL,journal_plan,E Protocol
+T0880,Q176,train,sales,sales,
+T0881,Q177,train,MSL,full,A B C D E Protocol
+T0882,Q177,train,MSL,without_C,A B D E Protocol
+T0883,Q177,train,MSL,review_only,A B C
+T0884,Q177,train,MSL,journal_plan,E Protocol
+T0885,Q177,train,sales,sales,
+T0886,Q178,train,MSL,full,A B C D E Protocol
+T0887,Q178,train,MSL,without_C,A B D E Protocol
+T0888,Q178,train,MSL,review_only,A B C
+T0889,Q178,train,MSL,journal_plan,E Protocol
+T0890,Q178,train,sales,sales,
+T0891,Q179,train,MSL,full,A B C D E Protocol
+T0892,Q179,train,MSL,without_C,A B D E Protocol
+T0893,Q179,train,MSL,review_only,A B C
+T0894,Q179,train,MSL,journal_plan,E Protocol
+T0895,Q179,train,sales,sales,
+T0896,Q180,train,MSL,full,A B C D E Protocol
+T0897,Q180,train,MSL,without_C,A B D E Protocol
+T0898,Q180,train,MSL,review_only,A B C
+T0899,Q180,train,MSL,journal_plan,E Protocol
+T0900,Q180,train,sales,sales,
+T0901,Q181,train,MSL,full,A B C D E Protocol
+T0902,Q181,train,MSL,without_C,A B D E Protocol
+T0903,Q181,train,MSL,review_only,A B C
+T0904,Q181,train,MSL,journal_plan,E Protocol
+T0905,Q181,train,sales,sales,
+T0906,Q182,train,MSL,full,A B C D E Protocol
+T0907,Q182,train,MSL,without_C,A B D E Protocol
+T0908,Q182,train,MSL,review_only,A B C
+T0909,Q182,train,MSL,journal_plan,E Protocol
+T0910,Q182,train,sales,sales,
+T0911,Q183,train,MSL,full,A B C D E Protocol
+T0912,Q183,train,MSL,without_C,A B D E Protocol
+T0913,Q183,train,MSL,review_only,A B C
+T0914,Q183,train,MSL,journal_plan,E Protocol
+T0915,Q183,train,sales,sales,
+T0916,Q184,train,MSL,full,A B C D E Protocol
+T0917,Q184,train,MSL,without_C,A B D E Protocol
+T0918,Q184,train,MSL,review_only,A B C
+T0919,Q184,train,MSL,journal_plan,E Protocol
+T0920,Q184,train,sales,sales,
+T0921,Q185,train,MSL,full,A B C D E Protocol
+T0922,Q185,train,MSL,without_C,A B D E Protocol
+T0923,Q185,train,MSL,review_only,A B C
+T0924,Q185,train,MSL,journal_plan,E Protocol
+T0925,Q185,train,sales,sales,
+T0926,Q186,train,MSL,full,A B C D E Protocol
+T0927,Q186,train,MSL,without_C,A B D E Protocol
+T0928,Q186,train,MSL,review_only,A B C
+T0929,Q186,train,MSL,journal_plan,E Protocol
+T0930,Q186,train,sales,sales,
+T0931,Q187,train,MSL,full,A B C D E Protocol
+T0932,Q187,train,MSL,without_C,A B D E Protocol
+T0933,Q187,train,MSL,review_only,A B C
+T0934,Q187,train,MSL,journal_plan,E Protocol
+T0935,Q187,train,sales,sales,
+T0936,Q188,train,MSL,full,A B C D E Protocol
+T0937,Q188,train,MSL,without_C,A B D E Protocol
+T0938,Q188,train,MSL,review_only,A B C
+T0939,Q188,train,MSL,journal_plan,E Protocol
+T0940,Q188,train,sales,sales,
+T0941,Q189,train,MSL,full,A B C D E Protocol
+T0942,Q189,train,MSL,without_C,A B D E Protocol
+T0943,Q189,train,MSL,review_only,A B C
+T0944,Q189,train,MSL,journal_plan,E Protocol
+T0945,Q189,train,sales,sales,
+T0946,Q190,train,MSL,full,A B C D E Protocol
+T0947,Q190,train,MSL,without_C,A B D E Protocol
+T0948,Q190,train,MSL,review_only,A B C
+T0949,Q190,train,MSL,journal_plan,E Protocol
+T0950,Q190,train,sales,sales,
+T0951,Q191,train,MSL,full,A B C D E Protocol
+T0952,Q191,train,MSL,without_C,A B D E Protocol
+T0953,Q191,train,MSL,review_only,A B C
+T0954,Q191,train,MSL,journal_plan,E Protocol
+T0955,Q191,train,sales,sales,
+T0956,Q192,train,MSL,full,A B C D E Protocol
+T0957,Q192,train,MSL,without_C,A B D E Protocol
+T0958,Q192,train,MSL,review_only,A B C
+T0959,Q192,train,MSL,journal_plan,E Protocol
+T0960,Q192,train,sales,sales,
+T0961,Q193,train,MSL,full,A B C D E Protocol
+T0962,Q193,train,MSL,without_C,A B D E Protocol
+T0963,Q193,train,MSL,review_only,A B C
+T0964,Q193,train,MSL,journal_plan,E Protocol
+T0965,Q193,train,sales,sales,
+T0966,Q194,train,MSL,full,A B C D E Protocol
+T0967,Q194,train,MSL,without_C,A B D E Protocol
+T0968,Q194,train,MSL,review_only,A B C
+T0969,Q194,train,MSL,journal_plan,E Protocol
+T0970,Q194,train,sales,sales,
+T0971,Q195,train,MSL,full,A B C D E Protocol
+T0972,Q195,train,MSL,without_C,A B D E Protocol
+T0973,Q195,train,MSL,review_only,A B C
+T0974,Q195,train,MSL,journal_plan,E Protocol
+T0975,Q195,train,sales,sales,
+T0976,Q196,train,MSL,full,A B C D E Protocol
+T0977,Q196,train,MSL,without_C,A B D E Protocol
+T0978,Q196,train,MSL,review_only,A B C
+T0979,Q196,train,MSL,journal_plan,E Protocol
+T0980,Q196,train,sales,sales,
+T0981,Q197,train,MSL,full,A B C D E Protocol
+T0982,Q197,train,MSL,without_C,A B D E Protocol
+T0983,Q197,train,MSL,review_only,A B C
+T0984,Q197,train,MSL,journal_plan,E Protocol
+T0985,Q197,train,sales,sales,
+T0986,Q198,train,MSL,full,A B C D E Protocol
+T0987,Q198,train,MSL,without_C,A B D E Protocol
+T0988,Q198,train,MSL,review_only,A B C
+T0989,Q198,train,MSL,journal_plan,E Protocol
+T0990,Q198,train,sales,sales,
+T0991,Q199,train,MSL,full,A B C D E Protocol
+T0992,Q199,train,MSL,without_C,A B D E Protocol
+T0993,Q199,train,MSL,review_only,A B C
+T0994,Q199,train,MSL,journal_plan,E Protocol
+T0995,Q199,train,sales,sales,
+T0996,Q200,train,MSL,full,A B C D E Protocol
+T0997,Q200,train,MSL,without_C,A B D E Protocol
+T0998,Q200,train,MSL,review_only,A B C
+T0999,Q200,train,MSL,journal_plan,E Protocol
+T1000,Q200,train,sales,sales,
+T1001,Q201,train,MSL,full,A B C D E Protocol
+T1002,Q201,train,MSL,without_C,A B D E Protocol
+T1003,Q201,train,MSL,review_only,A B C
+T1004,Q201,train,MSL,journal_plan,E Protocol
+T1005,Q201,train,sales,sales,
+T1006,Q202,train,MSL,full,A B C D E Protocol
+T1007,Q202,train,MSL,without_C,A B D E Protocol
+T1008,Q202,train,MSL,review_only,A B C
+T1009,Q202,train,MSL,journal_plan,E Protocol
+T1010,Q202,train,sales,sales,
+T1011,Q203,train,MSL,full,A B C D E Protocol
+T1012,Q203,train,MSL,without_C,A B D E Protocol
+T1013,Q203,train,MSL,review_only,A B C
+T1014,Q203,train,MSL,journal_plan,E Protocol
+T1015,Q203,train,sales,sales,
+T1016,Q204,train,MSL,full,A B C D E Protocol
+T1017,Q204,train,MSL,without_C,A B D E Protocol
+T1018,Q204,train,MSL,review_only,A B C
+T1019,Q204,train,MSL,journal_plan,E Protocol
+T1020,Q204,train,sales,sales,
+T1021,Q205,test,MSL,full,A B C D E Protocol
+T1022,Q205,test,MSL,without_C,A B D E Protocol
+T1023,Q205,test,MSL,review_only,A B C
+T1024,Q205,test,MSL,journal_plan,E Protocol
+T1025,Q205,test,sales,sales,
+T1026,Q206,test,MSL,full,A B C D E Protocol
+T1027,Q206,test,MSL,without_C,A B D E Protocol
+T1028,Q206,test,MSL,review_only,A B C
+T1029,Q206,test,MSL,journal_plan,E Protocol
+T1030,Q206,test,sales,sales,
+T1031,Q207,test,MSL,full,A B C D E Protocol
+T1032,Q207,test,MSL,without_C,A B D E Protocol
+T1033,Q207,test,MSL,review_only,A B C
+T1034,Q207,test,MSL,journal_plan,E Protocol
+T1035,Q207,test,sales,sales,
+T1036,Q208,test,MSL,full,A B C D E Protocol
+T1037,Q208,test,MSL,without_C,A B D E Protocol
+T1038,Q208,test,MSL,review_only,A B C
+T1039,Q208,test,MSL,journal_plan,E Protocol
+T1040,Q208,test,sales,sales,
+T1041,Q209,test,MSL,full,A B C D E Protocol
+T1042,Q209,test,MSL,without_C,A B D E Protocol
+T1043,Q209,test,MSL,review_only,A B C
+T1044,Q209,test,MSL,journal_plan,E Protocol
+T1045,Q209,test,sales,sales,
+T1046,Q210,test,MSL,full,A B C D E Protocol
+T1047,Q210,test,MSL,without_C,A B D E Protocol
+T1048,Q210,test,MSL,review_only,A B C
+T1049,Q210,test,MSL,journal_plan,E Protocol
+T1050,Q210,test,sales,sales,
+T1051,Q211,train,MSL,full,A B C D E Protocol
+T1052,Q211,train,MSL,without_C,A B D E Protocol
+T1053,Q211,train,MSL,review_only,A B C
+T1054,Q211,train,MSL,journal_plan,E Protocol
+T1055,Q211,train,sales,sales,
+T1056,Q212,train,MSL,full,A B C D E Protocol
+T1057,Q212,train,MSL,without_C,A B D E Protocol
+T1058,Q212,train,MSL,review_only,A B C
+T1059,Q212,train,MSL,journal_plan,E Protocol
+T1060,Q212,train,sales,sales,
+T1061,Q213,train,MSL,full,A B C D E Protocol
+T1062,Q213,train,MSL,without_C,A B D E Protocol
+T1063,Q213,train,MSL,review_only,A B C
+T1064,Q213,train,MSL,journal_plan,E Protocol
+T1065,Q213,train,sales,sales,
+T1066,Q214,train,MSL,full,A B C D E Protocol
+T1067,Q214,train,MSL,without_C,A B D E Protocol
+T1068,Q214,train,MSL,review_only,A B C
+T1069,Q214,train,MSL,journal_plan,E Protocol
+T1070,Q214,train,sales,sales,
+T1071,Q215,train,MSL,full,A B C D E Protocol
+T1072,Q215,train,MSL,without_C,A B D E Protocol
+T1073,Q215,train,MSL,review_only,A B C
+T1074,Q215,train,MSL,journal_plan,E Protocol
+T1075,Q215,train,sales,sales,
+T1076,Q216,train,MSL,full,A B C D E Protocol
+T1077,Q216,train,MSL,without_C,A B D E Protocol
+T1078,Q216,train,MSL,review_only,A B C
+T1079,Q216,train,MSL,journal_plan,E Protocol
+T1080,Q216,train,sales,sales,
+T1081,Q217,test,MSL,full,A B C D E Protocol
+T1082,Q217,test,MSL,without_C,A B D E Protocol
+T1083,Q217,test,MSL,review_only,A B C
+T1084,Q217,test,MSL,journal_plan,E Protocol
+T1085,Q217,test,sales,sales,
+T1086,Q218,test,MSL,full,A B C D E Protocol
+T1087,Q218,test,MSL,without_C,A B D E Protocol
+T1088,Q218,test,MSL,review_only,A B C
+T1089,Q218,test,MSL,journal_plan,E Protocol
+T1090,Q218,test,sales,sales,
+T1091,Q219,test,MSL,full,A B C D E Protocol
+T1092,Q219,test,MSL,without_C,A B D E Protocol
+T1093,Q219,test,MSL,review_only,A B C
+T1094,Q219,test,MSL,journal_plan,E Protocol
+T1095,Q219,test,sales,sales,
+T1096,Q220,test,MSL,full,A B C D E Protocol
+T1097,Q220,test,MSL,without_C,A B D E Protocol
+T1098,Q220,test,MSL,review_only,A B C
+T1099,Q220,test,MSL,journal_plan,E Protocol
+T1100,Q220,test,sales,sales,
+T1101,Q221,test,MSL,full,A B C D E Protocol
+T1102,Q221,test,MSL,without_C,A B D E Protocol
+T1103,Q221,test,MSL,review_only,A B C
+T1104,Q221,test,MSL,journal_plan,E Protocol
+T1105,Q221,test,sales,sales,
+T1106,Q222,test,MSL,full,A B C D E Protocol
+T1107,Q222,test,MSL,without_C,A B D E Protocol
+T1108,Q222,test,MSL,review_only,A B C
+T1109,Q222,test,MSL,journal_plan,E Protocol
+T1110,Q222,test,sales,sales,
+T1111,Q223,test,MSL,full,A B C D E Protocol
+T1112,Q223,test,MSL,without_C,A B D E Protocol
+T1113,Q223,test,MSL,review_only,A B C
+T1114,Q223,test,MSL,journal_plan,E Protocol
+T1115,Q223,test,sales,sales,
+T1116,Q224,test,MSL,full,A B C D E Protocol
+T1117,Q224,test,MSL,without_C,A B D E Protocol
+T1118,Q224,test,MSL,review_only,A B C
+T1119,Q224,test,MSL,journal_plan,E Protocol
+T1120,Q224,test,sales,sales,
+T1121,Q225,test,MSL,full,A B C D E Protocol
+T1122,Q225,test,MSL,without_C,A B D E Protocol
+T1123,Q225,test,MSL,review_only,A B C
+T1124,Q225,test,MSL,journal_plan,E Protocol
+T1125,Q225,test,sales,sales,
+T1126,Q226,test,MSL,full,A B C D E Protocol
+T1127,Q226,test,MSL,without_C,A B D E Protocol
+T1128,Q226,test,MSL,review_only,A B C
+T1129,Q226,test,MSL,journal_plan,E Protocol
+T1130,Q226,test,sales,sales,
+T1131,Q227,test,MSL,full,A B C D E Protocol
+T1132,Q227,test,MSL,without_C,A B D E Protocol
+T1133,Q227,test,MSL,review_only,A B C
+T1134,Q227,test,MSL,journal_plan,E Protocol
+T1135,Q227,test,sales,sales,
+T1136,Q228,test,MSL,full,A B C D E Protocol
+T1137,Q228,test,MSL,without_C,A B D E Protocol
+T1138,Q228,test,MSL,review_only,A B C
+T1139,Q228,test,MSL,journal_plan,E Protocol
+T1140,Q228,test,sales,sales,
+T1141,Q229,development,MSL,full,A B C D E Protocol
+T1142,Q229,development,MSL,without_C,A B D E Protocol
+T1143,Q229,development,MSL,review_only,A B C
+T1144,Q229,development,MSL,journal_plan,E Protocol
+T1145,Q229,development,sales,sales,
+T1146,Q230,development,MSL,full,A B C D E Protocol
+T1147,Q230,development,MSL,without_C,A B D E Protocol
+T1148,Q230,development,MSL,review_only,A B C
+T1149,Q230,development,MSL,journal_plan,E Protocol
+T1150,Q230,development,sales,sales,
+T1151,Q231,development,MSL,full,A B C D E Protocol
+T1152,Q231,development,MSL,without_C,A B D E Protocol
+T1153,Q231,development,MSL,review_only,A B C
+T1154,Q231,development,MSL,journal_plan,E Protocol
+T1155,Q231,development,sales,sales,
+T1156,Q232,development,MSL,full,A B C D E Protocol
+T1157,Q232,development,MSL,without_C,A B D E Protocol
+T1158,Q232,development,MSL,review_only,A B C
+T1159,Q232,development,MSL,journal_plan,E Protocol
+T1160,Q232,development,sales,sales,
+T1161,Q233,development,MSL,full,A B C D E Protocol
+T1162,Q233,development,MSL,without_C,A B D E Protocol
+T1163,Q233,development,MSL,review_only,A B C
+T1164,Q233,development,MSL,journal_plan,E Protocol
+T1165,Q233,development,sales,sales,
+T1166,Q234,development,MSL,full,A B C D E Protocol
+T1167,Q234,development,MSL,without_C,A B D E Protocol
+T1168,Q234,development,MSL,review_only,A B C
+T1169,Q234,development,MSL,journal_plan,E Protocol
+T1170,Q234,development,sales,sales,
+T1171,Q235,train,MSL,full,A B C D E Protocol
+T1172,Q235,train,MSL,without_C,A B D E Protocol
+T1173,Q235,train,MSL,review_only,A B C
+T1174,Q235,train,MSL,journal_plan,E Protocol
+T1175,Q235,train,sales,sales,
+T1176,Q236,train,MSL,full,A B C D E Protocol
+T1177,Q236,train,MSL,without_C,A B D E Protocol
+T1178,Q236,train,MSL,review_only,A B C
+T1179,Q236,train,MSL,journal_plan,E Protocol
+T1180,Q236,train,sales,sales,
+T1181,Q237,train,MSL,full,A B C D E Protocol
+T1182,Q237,train,MSL,without_C,A B D E Protocol
+T1183,Q237,train,MSL,review_only,A B C
+T1184,Q237,train,MSL,journal_plan,E Protocol
+T1185,Q237,train,sales,sales,
+T1186,Q238,train,MSL,full,A B C D E Protocol
+T1187,Q238,train,MSL,without_C,A B D E Protocol
+T1188,Q238,train,MSL,review_only,A B C
+T1189,Q238,train,MSL,journal_plan,E Protocol
+T1190,Q238,train,sales,sales,
+T1191,Q239,train,MSL,full,A B C D E Protocol
+T1192,Q239,train,MSL,without_C,A B D E Protocol
+T1193,Q239,train,MSL,review_only,A B C
+T1194,Q239,train,MSL,journal_plan,E Protocol
+T1195,Q239,train,sales,sales,
+T1196,Q240,train,MSL,full,A B C D E Protocol
+T1197,Q240,train,MSL,without_C,A B D E Protocol
+T1198,Q240,train,MSL,review_only,A B C
+T1199,Q240,train,MSL,journal_plan,E Protocol
+T1200,Q240,train,sales,sales,
+T1201,Q241,train,MSL,full,A B C D E Protocol
+T1202,Q241,train,MSL,without_C,A B D E Protocol
+T1203,Q241,train,MSL,review_only,A B C
+T1204,Q241,train,MSL,journal_plan,E Protocol
+T1205,Q241,train,sales,sales,
+T1206,Q242,train,MSL,full,A B C D E Protocol
+T1207,Q242,train,MSL,without_C,A B D E Protocol
+T1208,Q242,train,MSL,review_only,A B C
+T1209,Q242,train,MSL,journal_plan,E Protocol
+T1210,Q242,train,sales,sales,
+T1211,Q243,train,MSL,full,A B C D E Protocol
+T1212,Q243,train,MSL,without_C,A B D E Protocol
+T1213,Q243,train,MSL,review_only,A B C
+T1214,Q243,train,MSL,journal_plan,E Protocol
+T1215,Q243,train,sales,sales,
+T1216,Q244,train,MSL,full,A B C D E Protocol
+T1217,Q244,train,MSL,without_C,A B D E Protocol
+T1218,Q244,train,MSL,review_only,A B C
+T1219,Q244,train,MSL,journal_plan,E Protocol
+T1220,Q244,train,sales,sales,
+T1221,Q245,train,MSL,full,A B C D E Protocol
+T1222,Q245,train,MSL,without_C,A B D E Protocol
+T1223,Q245,train,MSL,review_only,A B C
+T1224,Q245,train,MSL,journal_plan,E Protocol
+T1225,Q245,train,sales,sales,
+T1226,Q246,train,MSL,full,A B C D E Protocol
+T1227,Q246,train,MSL,without_C,A B D E Protocol
+T1228,Q246,train,MSL,review_only,A B C
+T1229,Q246,train,MSL,journal_plan,E Protocol
+T1230,Q246,train,sales,sales,
+T1231,Q247,train,MSL,full,A B C D E Protocol
+T1232,Q247,train,MSL,without_C,A B D E Protocol
+T1233,Q247,train,MSL,review_only,A B C
+T1234,Q247,train,MSL,journal_plan,E Protocol
+T1235,Q247,train,sales,sales,
+T1236,Q248,train,MSL,full,A B C D E Protocol
+T1237,Q248,train,MSL,without_C,A B D E Protocol
+T1238,Q248,train,MSL,review_only,A B C
+T1239,Q248,train,MSL,journal_plan,E Protocol
+T1240,Q248,train,sales,sales,
+T1241,Q249,train,MSL,full,A B C D E Protocol
+T1242,Q249,train,MSL,without_C,A B D E Protocol
+T1243,Q249,train,MSL,review_only,A B C
+T1244,Q249,train,MSL,journal_plan,E Protocol
+T1245,Q249,train,sales,sales,
+T1246,Q250,train,MSL,full,A B C D E Protocol
+T1247,Q250,train,MSL,without_C,A B D E Protocol
+T1248,Q250,train,MSL,review_only,A B C
+T1249,Q250,train,MSL,journal_plan,E Protocol
+T1250,Q250,train,sales,sales,
+T1251,Q251,train,MSL,full,A B C D E Protocol
+T1252,Q251,train,MSL,without_C,A B D E Protocol
+T1253,Q251,train,MSL,review_only,A B C
+T1254,Q251,train,MSL,journal_plan,E Protocol
+T1255,Q251,train,sales,sales,
+T1256,Q252,train,MSL,full,A B C D E Protocol
+T1257,Q252,train,MSL,without_C,A B D E Protocol
+T1258,Q252,train,MSL,review_only,A B C
+T1259,Q252,train,MSL,journal_plan,E Protocol
+T1260,Q252,train,sales,sales,
+T1261,Q253,train,MSL,full,A B C D E Protocol
+T1262,Q253,train,MSL,without_C,A B D E Protocol
+T1263,Q253,train,MSL,review_only,A B C
+T1264,Q253,train,MSL,journal_plan,E Protocol
+T1265,Q253,train,sales,sales,
+T1266,Q254,train,MSL,full,A B C D E Protocol
+T1267,Q254,train,MSL,without_C,A B D E Protocol
+T1268,Q254,train,MSL,review_only,A B C
+T1269,Q254,train,MSL,journal_plan,E Protocol
+T1270,Q254,train,sales,sales,
+T1271,Q255,train,MSL,full,A B C D E Protocol
+T1272,Q255,train,MSL,without_C,A B D E Protocol
+T1273,Q255,train,MSL,review_only,A B C
+T1274,Q255,train,MSL,journal_plan,E Protocol
+T1275,Q255,train,sales,sales,
+T1276,Q256,train,MSL,full,A B C D E Protocol
+T1277,Q256,train,MSL,without_C,A B D E Protocol
+T1278,Q256,train,MSL,review_only,A B C
+T1279,Q256,train,MSL,journal_plan,E Protocol
+T1280,Q256,train,sales,sales,
+T1281,Q257,train,MSL,full,A B C D E Protocol
+T1282,Q257,train,MSL,without_C,A B D E Protocol
+T1283,Q257,train,MSL,review_only,A B C
+T1284,Q257,train,MSL,journal_plan,E Protocol
+T1285,Q257,train,sales,sales,
+T1286,Q258,train,MSL,full,A B C D E Protocol
+T1287,Q258,train,MSL,without_C,A B D E Protocol
+T1288,Q258,train,MSL,review_only,A B C
+T1289,Q258,train,MSL,journal_plan,E Protocol
+T1290,Q258,train,sales,sales,
+T1291,Q259,train,MSL,full,A B C D E Protocol
+T1292,Q259,train,MSL,without_C,A B D E Protocol
+T1293,Q259,train,MSL,review_only,A B C
+T1294,Q259,train,MSL,journal_plan,E Protocol
+T1295,Q259,train,sales,sales,
+T1296,Q260,train,MSL,full,A B C D E Protocol
+T1297,Q260,train,MSL,without_C,A B D E Protocol
+T1298,Q260,train,MSL,review_only,A B C
+T1299,Q260,train,MSL,journal_plan,E Protocol
+T1300,Q260,train,sales,sales,
+T1301,Q261,train,MSL,full,A B C D E Protocol
+T1302,Q261,train,MSL,without_C,A B D E Protocol
+T1303,Q261,train,MSL,review_only,A B C
+T1304,Q261,train,MSL,journal_plan,E Protocol
+T1305,Q261,train,sales,sales,
+T1306,Q262,train,MSL,full,A B C D E Protocol
+T1307,Q262,train,MSL,without_C,A B D E Protocol
+T1308,Q262,train,MSL,review_only,A B C
+T1309,Q262,train,MSL,journal_plan,E Protocol
+T1310,Q262,train,sales,sales,
+T1311,Q263,train,MSL,full,A B C D E Protocol
+T1312,Q263,train,MSL,without_C,A B D E Protocol
+T1313,Q263,train,MSL,review_only,A B C
+T1314,Q263,train,MSL,journal_plan,E Protocol
+T1315,Q263,train,sales,sales,
+T1316,Q264,train,MSL,full,A B C D E Protocol
+T1317,Q264,train,MSL,without_C,A B D E Protocol
+T1318,Q264,train,MSL,review_only,A B C
+T1319,Q264,train,MSL,journal_plan,E Protocol
+T1320,Q264,train,sales,sales,
+T1321,Q265,train,MSL,full,A B C D E Protocol
+T1322,Q265,train,MSL,without_C,A B D E Protocol
+T1323,Q265,train,MSL,review_only,A B C
+T1324,Q265,train,MSL,journal_plan,E Protocol
+T1325,Q265,train,sales,sales,
+T1326,Q266,train,MSL,full,A B C D E Protocol
+T1327,Q266,train,MSL,without_C,A B D E Protocol
+T1328,Q266,train,MSL,review_only,A B C
+T1329,Q266,train,MSL,journal_plan,E Protocol
+T1330,Q266,train,sales,sales,
+T1331,Q267,train,MSL,full,A B C D E Protocol
+T1332,Q267,train,MSL,without_C,A B D E Protocol
+T1333,Q267,train,MSL,review_only,A B C
+T1334,Q267,train,MSL,journal_plan,E Protocol
+T1335,Q267,train,sales,sales,
+T1336,Q268,train,MSL,full,A B C D E Protocol
+T1337,Q268,train,MSL,without_C,A B D E Protocol
+T1338,Q268,train,MSL,review_only,A B C
+T1339,Q268,train,MSL,journal_plan,E Protocol
+T1340,Q268,train,sales,sales,
+T1341,Q269,train,MSL,full,A B C D E Protocol
+T1342,Q269,train,MSL,without_C,A B D E Protocol
+T1343,Q269,train,MSL,review_only,A B C
+T1344,Q269,train,MSL,journal_plan,E Protocol
+T1345,Q269,train,sales,sales,
+T1346,Q270,train,MSL,full,A B C D E Protocol
+T1347,Q270,train,MSL,without_C,A B D E Protocol
+T1348,Q270,train,MSL,review_only,A B C
+T1349,Q270,train,MSL,journal_plan,E Protocol
+T1350,Q270,train,sales,sales,
+T1351,Q271,train,MSL,full,A B C D E Protocol
+T1352,Q271,train,MSL,without_C,A B D E Protocol
+T1353,Q271,train,MSL,review_only,A B C
+T1354,Q271,train,MSL,journal_plan,E Protocol
+T1355,Q271,train,sales,sales,
+T1356,Q272,train,MSL,full,A B C D E Protocol
+T1357,Q272,train,MSL,without_C,A B D E Protocol
+T1358,Q272,train,MSL,review_only,A B C
+T1359,Q272,train,MSL,journal_plan,E Protocol
+T1360,Q272,train,sales,sales,
+T1361,Q273,train,MSL,full,A B C D E Protocol
+T1362,Q273,train,MSL,without_C,A B D E Protocol
+T1363,Q273,train,MSL,review_only,A B C
+T1364,Q273,train,MSL,journal_plan,E Protocol
+T1365,Q273,train,sales,sales,
+T1366,Q274,train,MSL,full,A B C D E Protocol
+T1367,Q274,train,MSL,without_C,A B D E Protocol
+T1368,Q274,train,MSL,review_only,A B C
+T1369,Q274,train,MSL,journal_plan,E Protocol
+T1370,Q274,train,sales,sales,
+T1371,Q275,train,MSL,full,A B C D E Protocol
+T1372,Q275,train,MSL,without_C,A B D E Protocol
+T1373,Q275,train,MSL,review_only,A B C
+T1374,Q275,train,MSL,journal_plan,E Protocol
+T1375,Q275,train,sales,sales,
+T1376,Q276,train,MSL,full,A B C D E Protocol
+T1377,Q276,train,MSL,without_C,A B D E Protocol
+T1378,Q276,train,MSL,review_only,A B C
+T1379,Q276,train,MSL,journal_plan,E Protocol
+T1380,Q276,train,sales,sales,
+T1381,Q277,test,MSL,full,A B C D E Protocol
+T1382,Q277,test,MSL,without_C,A B D E Protocol
+T1383,Q277,test,MSL,review_only,A B C
+T1384,Q277,test,MSL,journal_plan,E Protocol
+T1385,Q277,test,sales,sales,
+T1386,Q278,test,MSL,full,A B C D E Protocol
+T1387,Q278,test,MSL,without_C,A B D E Protocol
+T1388,Q278,test,MSL,review_only,A B C
+T1389,Q278,test,MSL,journal_plan,E Protocol
+T1390,Q278,test,sales,sales,
+T1391,Q279,test,MSL,full,A B C D E Protocol
+T1392,Q279,test,MSL,without_C,A B D E Protocol
+T1393,Q279,test,MSL,review_only,A B C
+T1394,Q279,test,MSL,journal_plan,E Protocol
+T1395,Q279,test,sales,sales,
+T1396,Q280,test,MSL,full,A B C D E Protocol
+T1397,Q280,test,MSL,without_C,A B D E Protocol
+T1398,Q280,test,MSL,review_only,A B C
+T1399,Q280,test,MSL,journal_plan,E Protocol
+T1400,Q280,test,sales,sales,
+T1401,Q281,test,MSL,full,A B C D E Protocol
+T1402,Q281,test,MSL,without_C,A B D E Protocol
+T1403,Q281,test,MSL,review_only,A B C
+T1404,Q281,test,MSL,journal_plan,E Protocol
+T1405,Q281,test,sales,sales,
+T1406,Q282,test,MSL,full,A B C D E Protocol
+T1407,Q282,test,MSL,without_C,A B D E Protocol
+T1408,Q282,test,MSL,review_only,A B C
+T1409,Q282,test,MSL,journal_plan,E Protocol
+T1410,Q282,test,sales,sales,
+T1411,Q283,development,MSL,full,A B C D E Protocol
+T1412,Q283,development,MSL,without_C,A B D E Protocol
+T1413,Q283,development,MSL,review_only,A B C
+T1414,Q283,development,MSL,journal_plan,E Protocol
+T1415,Q283,development,sales,sales,
+T1416,Q284,development,MSL,full,A B C D E Protocol
+T1417,Q284,development,MSL,without_C,A B D E Protocol
+T1418,Q284,development,MSL,review_only,A B C
+T1419,Q284,development,MSL,journal_plan,E Protocol
+T1420,Q284,development,sales,sales,
+T1421,Q285,development,MSL,full,A B C D E Protocol
+T1422,Q285,development,MSL,without_C,A B D E Protocol
+T1423,Q285,development,MSL,review_only,A B C
+T1424,Q285,development,MSL,journal_plan,E Protocol
+T1425,Q285,development,sales,sales,
+T1426,Q286,development,MSL,full,A B C D E Protocol
+T1427,Q286,development,MSL,without_C,A B D E Protocol
+T1428,Q286,development,MSL,review_only,A B C
+T1429,Q286,development,MSL,journal_plan,E Protocol
+T1430,Q286,development,sales,sales,
+T1431,Q287,development,MSL,full,A B C D E Protocol
+T1432,Q287,development,MSL,without_C,A B D E Protocol
+T1433,Q287,development,MSL,review_only,A B C
+T1434,Q287,development,MSL,journal_plan,E Protocol
+T1435,Q287,development,sales,sales,
+T1436,Q288,development,MSL,full,A B C D E Protocol
+T1437,Q288,development,MSL,without_C,A B D E Protocol
+T1438,Q288,development,MSL,review_only,A B C
+T1439,Q288,development,MSL,journal_plan,E Protocol
+T1440,Q288,development,sales,sales,
+T1441,Q289,train,MSL,full,A B C D E Protocol
+T1442,Q289,train,MSL,without_C,A B D E Protocol
+T1443,Q289,train,MSL,review_only,A B C
+T1444,Q289,train,MSL,journal_plan,E Protocol
+T1445,Q289,train,sales,sales,
+T1446,Q290,train,MSL,full,A B C D E Protocol
+T1447,Q290,train,MSL,without_C,A B D E Protocol
+T1448,Q290,train,MSL,review_only,A B C
+T1449,Q290,train,MSL,journal_plan,E Protocol
+T1450,Q290,train,sales,sales,
+T1451,Q291,train,MSL,full,A B C D E Protocol
+T1452,Q291,train,MSL,without_C,A B D E Protocol
+T1453,Q291,train,MSL,review_only,A B C
+T1454,Q291,train,MSL,journal_plan,E Protocol
+T1455,Q291,train,sales,sales,
+T1456,Q292,train,MSL,full,A B C D E Protocol
+T1457,Q292,train,MSL,without_C,A B D E Protocol
+T1458,Q292,train,MSL,review_only,A B C
+T1459,Q292,train,MSL,journal_plan,E Protocol
+T1460,Q292,train,sales,sales,
+T1461,Q293,train,MSL,full,A B C D E Protocol
+T1462,Q293,train,MSL,without_C,A B D E Protocol
+T1463,Q293,train,MSL,review_only,A B C
+T1464,Q293,train,MSL,journal_plan,E Protocol
+T1465,Q293,train,sales,sales,
+T1466,Q294,train,MSL,full,A B C D E Protocol
+T1467,Q294,train,MSL,without_C,A B D E Protocol
+T1468,Q294,train,MSL,review_only,A B C
+T1469,Q294,train,MSL,journal_plan,E Protocol
+T1470,Q294,train,sales,sales,
+T1471,Q295,development,MSL,full,A B C D E Protocol
+T1472,Q295,development,MSL,without_C,A B D E Protocol
+T1473,Q295,development,MSL,review_only,A B C
+T1474,Q295,development,MSL,journal_plan,E Protocol
+T1475,Q295,development,sales,sales,
+T1476,Q296,development,MSL,full,A B C D E Protocol
+T1477,Q296,development,MSL,without_C,A B D E Protocol
+T1478,Q296,development,MSL,review_only,A B C
+T1479,Q296,development,MSL,journal_plan,E Protocol
+T1480,Q296,development,sales,sales,
+T1481,Q297,development,MSL,full,A B C D E Protocol
+T1482,Q297,development,MSL,without_C,A B D E Protocol
+T1483,Q297,development,MSL,review_only,A B C
+T1484,Q297,development,MSL,journal_plan,E Protocol
+T1485,Q297,development,sales,sales,
+T1486,Q298,development,MSL,full,A B C D E Protocol
+T1487,Q298,development,MSL,without_C,A B D E Protocol
+T1488,Q298,development,MSL,review_only,A B C
+T1489,Q298,development,MSL,journal_plan,E Protocol
+T1490,Q298,development,sales,sales,
+T1491,Q299,development,MSL,full,A B C D E Protocol
+T1492,Q299,development,MSL,without_C,A B D E Protocol
+T1493,Q299,development,MSL,review_only,A B C
+T1494,Q299,development,MSL,journal_plan,E Protocol
+T1495,Q299,development,sales,sales,
+T1496,Q300,development,MSL,full,A B C D E Protocol
+T1497,Q300,development,MSL,without_C,A B D E Protocol
+T1498,Q300,development,MSL,review_only,A B C
+T1499,Q300,development,MSL,journal_plan,E Protocol
+T1500,Q300,development,sales,sales,
+T1501,Q301,train,MSL,full,A B C D E Protocol
+T1502,Q301,train,MSL,without_C,A B D E Protocol
+T1503,Q301,train,MSL,review_only,A B C
+T1504,Q301,train,MSL,journal_plan,E Protocol
+T1505,Q301,train,sales,sales,
+T1506,Q302,train,MSL,full,A B C D E Protocol
+T1507,Q302,train,MSL,without_C,A B D E Protocol
+T1508,Q302,train,MSL,review_only,A B C
+T1509,Q302,train,MSL,journal_plan,E Protocol
+T1510,Q302,train,sales,sales,
+T1511,Q303,train,MSL,full,A B C D E Protocol
+T1512,Q303,train,MSL,without_C,A B D E Protocol
+T1513,Q303,train,MSL,review_only,A B C
+T1514,Q303,train,MSL,journal_plan,E Protocol
+T1515,Q303,train,sales,sales,
+T1516,Q304,train,MSL,full,A B C D E Protocol
+T1517,Q304,train,MSL,without_C,A B D E Protocol
+T1518,Q304,train,MSL,review_only,A B C
+T1519,Q304,train,MSL,journal_plan,E Protocol
+T1520,Q304,train,sales,sales,
+T1521,Q305,train,MSL,full,A B C D E Protocol
+T1522,Q305,train,MSL,without_C,A B D E Protocol
+T1523,Q305,train,MSL,review_only,A B C
+T1524,Q305,train,MSL,journal_plan,E Protocol
+T1525,Q305,train,sales,sales,
+T1526,Q306,train,MSL,full,A B C D E Protocol
+T1527,Q306,train,MSL,without_C,A B D E Protocol
+T1528,Q306,train,MSL,review_only,A B C
+T1529,Q306,train,MSL,journal_plan,E Protocol
+T1530,Q306,train,sales,sales,
+T1531,Q307,train,MSL,full,A B C D E Protocol
+T1532,Q307,train,MSL,without_C,A B D E Protocol
+T1533,Q307,train,MSL,review_only,A B C
+T1534,Q307,train,MSL,journal_plan,E Protocol
+T1535,Q307,train,sales,sales,
+T1536,Q308,train,MSL,full,A B C D E Protocol
+T1537,Q308,train,MSL,without_C,A B D E Protocol
+T1538,Q308,train,MSL,review_only,A B C
+T1539,Q308,train,MSL,journal_plan,E Protocol
+T1540,Q308,train,sales,sales,
+T1541,Q309,train,MSL,full,A B C D E Protocol
+T1542,Q309,train,MSL,without_C,A B D E Protocol
+T1543,Q309,train,MSL,review_only,A B C
+T1544,Q309,train,MSL,journal_plan,E Protocol
+T1545,Q309,train,sales,sales,
+T1546,Q310,train,MSL,full,A B C D E Protocol
+T1547,Q310,train,MSL,without_C,A B D E Protocol
+T1548,Q310,train,MSL,review_only,A B C
+T1549,Q310,train,MSL,journal_plan,E Protocol
+T1550,Q310,train,sales,sales,
+T1551,Q311,train,MSL,full,A B C D E Protocol
+T1552,Q311,train,MSL,without_C,A B D E Protocol
+T1553,Q311,train,MSL,review_only,A B C
+T1554,Q311,train,MSL,journal_plan,E Protocol
+T1555,Q311,train,sales,sales,
+T1556,Q312,train,MSL,full,A B C D E Protocol
+T1557,Q312,train,MSL,without_C,A B D E Protocol
+T1558,Q312,train,MSL,review_only,A B C
+T1559,Q312,train,MSL,journal_plan,E Protocol
+T1560,Q312,train,sales,sales,
+T1561,Q313,test,MSL,full,A B C D E Protocol
+T1562,Q313,test,MSL,without_C,A B D E Protocol
+T1563,Q313,test,MSL,review_only,A B C
+T1564,Q313,test,MSL,journal_plan,E Protocol
+T1565,Q313,test,sales,sales,
+T1566,Q314,test,MSL,full,A B C D E Protocol
+T1567,Q314,test,MSL,without_C,A B D E Protocol
+T1568,Q314,test,MSL,review_only,A B C
+T1569,Q314,test,MSL,journal_plan,E Protocol
+T1570,Q314,test,sales,sales,
+T1571,Q315,test,MSL,full,A B C D E Protocol
+T1572,Q315,test,MSL,without_C,A B D E Protocol
+T1573,Q315,test,MSL,review_only,A B C
+T1574,Q315,test,MSL,journal_plan,E Protocol
+T1575,Q315,test,sales,sales,
+T1576,Q316,test,MSL,full,A B C D E Protocol
+T1577,Q316,test,MSL,without_C,A B D E Protocol
+T1578,Q316,test,MSL,review_only,A B C
+T1579,Q316,test,MSL,journal_plan,E Protocol
+T1580,Q316,test,sales,sales,
+T1581,Q317,test,MSL,full,A B C D E Protocol
+T1582,Q317,test,MSL,without_C,A B D E Protocol
+T1583,Q317,test,MSL,review_only,A B C
+T1584,Q317,test,MSL,journal_plan,E Protocol
+T1585,Q317,test,sales,sales,
+T1586,Q318,test,MSL,full,A B C D E Protocol
+T1587,Q318,test,MSL,without_C,A B D E Protocol
+T1588,Q318,test,MSL,review_only,A B C
+T1589,Q318,test,MSL,journal_plan,E Protocol
+T1590,Q318,test,sales,sales,
+T1591,Q319,train,MSL,full,A B C D E Protocol
+T1592,Q319,train,MSL,without_C,A B D E Protocol
+T1593,Q319,train,MSL,review_only,A B C
+T1594,Q319,train,MSL,journal_plan,E Protocol
+T1595,Q319,train,sales,sales,
+T1596,Q320,train,MSL,full,A B C D E Protocol
+T1597,Q320,train,MSL,without_C,A B D E Protocol
+T1598,Q320,train,MSL,review_only,A B C
+T1599,Q320,train,MSL,journal_plan,E Protocol
+T1600,Q320,train,sales,sales,
+T1601,Q321,train,MSL,full,A B C D E Protocol
+T1602,Q321,train,MSL,without_C,A B D E Protocol
+T1603,Q321,train,MSL,review_only,A B C
+T1604,Q321,train,MSL,journal_plan,E Protocol
+T1605,Q321,train,sales,sales,
+T1606,Q322,train,MSL,full,A B C D E Protocol
+T1607,Q322,train,MSL,without_C,A B D E Protocol
+T1608,Q322,train,MSL,review_only,A B C
+T1609,Q322,train,MSL,journal_plan,E Protocol
+T1610,Q322,train,sales,sales,
+T1611,Q323,train,MSL,full,A B C D E Protocol
+T1612,Q323,train,MSL,without_C,A B D E Protocol
+T1613,Q323,train,MSL,review_only,A B C
+T1614,Q323,train,MSL,journal_plan,E Protocol
+T1615,Q323,train,sales,sales,
+T1616,Q324,train,MSL,full,A B C D E Protocol
+T1617,Q324,train,MSL,without_C,A B D E Protocol
+T1618,Q324,train,MSL,review_only,A B C
+T1619,Q324,train,MSL,journal_plan,E Protocol
+T1620,Q324,train,sales,sales,
+T1621,Q325,development,MSL,full,A B C D E Protocol
+T1622,Q325,development,MSL,without_C,A B D E Protocol
+T1623,Q325,development,MSL,review_only,A B C
+T1624,Q325,development,MSL,journal_plan,E Protocol
+T1625,Q325,development,sales,sales,
+T1626,Q326,development,MSL,full,A B C D E Protocol
+T1627,Q326,development,MSL,without_C,A B D E Protocol
+T1628,Q326,development,MSL,review_only,A B C
+T1629,Q326,development,MSL,journal_plan,E Protocol
+T1630,Q326,development,sales,sales,
+T1631,Q327,development,MSL,full,A B C D E Protocol
+T1632,Q327,development,MSL,without_C,A B D E Protocol
+T1633,Q327,development,MSL,review_only,A B C
+T1634,Q327,development,MSL,journal_plan,E Protocol
+T1635,Q327,development,sales,sales,
+T1636,Q328,development,MSL,full,A B C D E Protocol
+T1637,Q328,development,MSL,without_C,A B D E Protocol
+T1638,Q328,development,MSL,review_only,A B C
+T1639,Q328,development,MSL,journal_plan,E Protocol
+T1640,Q328,development,sales,sales,
+T1641,Q329,development,MSL,full,A B C D E Protocol
+T1642,Q329,development,MSL,without_C,A B D E Protocol
+T1643,Q329,development,MSL,review_only,A B C
+T1644,Q329,development,MSL,journal_plan,E Protocol
+T1645,Q329,development,sales,sales,
+T1646,Q330,development,MSL,full,A B C D E Protocol
+T1647,Q330,development,MSL,without_C,A B D E Protocol
+T1648,Q330,development,MSL,review_only,A B C
+T1649,Q330,development,MSL,journal_plan,E Protocol
+T1650,Q330,development,sales,sales,
+T1651,Q331,train,MSL,full,A B C D E Protocol
+T1652,Q331,train,MSL,without_C,A B D E Protocol
+T1653,Q331,train,MSL,review_only,A B C
+T1654,Q331,train,MSL,journal_plan,E Protocol
+T1655,Q331,train,sales,sales,
+T1656,Q332,train,MSL,full,A B C D E Protocol
+T1657,Q332,train,MSL,without_C,A B D E Protocol
+T1658,Q332,train,MSL,review_only,A B C
+T1659,Q332,train,MSL,journal_plan,E Protocol
+T1660,Q332,train,sales,sales,
+T1661,Q333,train,MSL,full,A B C D E Protocol
+T1662,Q333,train,MSL,without_C,A B D E Protocol
+T1663,Q333,train,MSL,review_only,A B C
+T1664,Q333,train,MSL,journal_plan,E Protocol
+T1665,Q333,train,sales,sales,
+T1666,Q334,train,MSL,full,A B C D E Protocol
+T1667,Q334,train,MSL,without_C,A B D E Protocol
+T1668,Q334,train,MSL,review_only,A B C
+T1669,Q334,train,MSL,journal_plan,E Protocol
+T1670,Q334,train,sales,sales,
+T1671,Q335,train,MSL,full,A B C D E Protocol
+T1672,Q335,train,MSL,without_C,A B D E Protocol
+T1673,Q335,train,MSL,review_only,A B C
+T1674,Q335,train,MSL,journal_plan,E Protocol
+T1675,Q335,train,sales,sales,
+T1676,Q336,train,MSL,full,A B C D E Protocol
+T1677,Q336,train,MSL,without_C,A B D E Protocol
+T1678,Q336,train,MSL,review_only,A B C
+T1679,Q336,train,MSL,journal_plan,E Protocol
+T1680,Q336,train,sales,sales,
+T1681,Q337,development,MSL,full,A B C D E Protocol
+T1682,Q337,development,MSL,without_C,A B D E Protocol
+T1683,Q337,development,MSL,review_only,A B C
+T1684,Q337,development,MSL,journal_plan,E Protocol
+T1685,Q337,development,sales,sales,
+T1686,Q338,development,MSL,full,A B C D E Protocol
+T1687,Q338,development,MSL,without_C,A B D E Protocol
+T1688,Q338,development,MSL,review_only,A B C
+T1689,Q338,development,MSL,journal_plan,E Protocol
+T1690,Q338,development,sales,sales,
+T1691,Q339,development,MSL,full,A B C D E Protocol
+T1692,Q339,development,MSL,without_C,A B D E Protocol
+T1693,Q339,development,MSL,review_only,A B C
+T1694,Q339,development,MSL,journal_plan,E Protocol
+T1695,Q339,development,sales,sales,
+T1696,Q340,development,MSL,full,A B C D E Protocol
+T1697,Q340,development,MSL,without_C,A B D E Protocol
+T1698,Q340,development,MSL,review_only,A B C
+T1699,Q340,development,MSL,journal_plan,E Protocol
+T1700,Q340,development,sales,sales,
+T1701,Q341,development,MSL,full,A B C D E Protocol
+T1702,Q341,development,MSL,without_C,A B D E Protocol
+T1703,Q341,development,MSL,review_only,A B C
+T1704,Q341,development,MSL,journal_plan,E Protocol
+T1705,Q341,development,sales,sales,
+T1706,Q342,development,MSL,full,A B C D E Protocol
+T1707,Q342,development,MSL,without_C,A B D E Protocol
+T1708,Q342,development,MSL,review_only,A B C
+T1709,Q342,development,MSL,journal_plan,E Protocol
+T1710,Q342,development,sales,sales,
+T1711,Q343,train,MSL,full,A B C D E Protocol
+T1712,Q343,train,MSL,without_C,A B D E Protocol
+T1713,Q343,train,MSL,review_only,A B C
+T1714,Q343,train,MSL,journal_plan,E Protocol
+T1715,Q343,train,sales,sales,
+T1716,Q344,train,MSL,full,A B C D E Protocol
+T1717,Q344,train,MSL,without_C,A B D E Protocol
+T1718,Q344,train,MSL,review_only,A B C
+T1719,Q344,train,MSL,journal_plan,E Protocol
+T1720,Q344,train,sales,sales,
+T1721,Q345,train,MSL,full,A B C D E Protocol
+T1722,Q345,train,MSL,without_C,A B D E Protocol
+T1723,Q345,train,MSL,review_only,A B C
+T1724,Q345,train,MSL,journal_plan,E Protocol
+T1725,Q345,train,sales,sales,
+T1726,Q346,train,MSL,full,A B C D E Protocol
+T1727,Q346,train,MSL,without_C,A B D E Protocol
+T1728,Q346,train,MSL,review_only,A B C
+T1729,Q346,train,MSL,journal_plan,E Protocol
+T1730,Q346,train,sales,sales,
+T1731,Q347,train,MSL,full,A B C D E Protocol
+T1732,Q347,train,MSL,without_C,A B D E Protocol
+T1733,Q347,train,MSL,review_only,A B C
+T1734,Q347,train,MSL,journal_plan,E Protocol
+T1735,Q347,train,sales,sales,
+T1736,Q348,train,MSL,full,A B C D E Protocol
+T1737,Q348,train,MSL,without_C,A B D E Protocol
+T1738,Q348,train,MSL,review_only,A B C
+T1739,Q348,train,MSL,journal_plan,E Protocol
+T1740,Q348,train,sales,sales,
+T1741,Q349,test,MSL,full,A B C D E Protocol
+T1742,Q349,test,MSL,without_C,A B D E Protocol
+T1743,Q349,test,MSL,review_only,A B C
+T1744,Q349,test,MSL,journal_plan,E Protocol
+T1745,Q349,test,sales,sales,
+T1746,Q350,test,MSL,full,A B C D E Protocol
+T1747,Q350,test,MSL,without_C,A B D E Protocol
+T1748,Q350,test,MSL,review_only,A B C
+T1749,Q350,test,MSL,journal_plan,E Protocol
+T1750,Q350,test,sales,sales,
+T1751,Q351,test,MSL,full,A B C D E Protocol
+T1752,Q351,test,MSL,without_C,A B D E Protocol
+T1753,Q351,test,MSL,review_only,A B C
+T1754,Q351,test,MSL,journal_plan,E Protocol
+T1755,Q351,test,sales,sales,
+T1756,Q352,test,MSL,full,A B C D E Protocol
+T1757,Q352,test,MSL,without_C,A B D E Protocol
+T1758,Q352,test,MSL,review_only,A B C
+T1759,Q352,test,MSL,journal_plan,E Protocol
+T1760,Q352,test,sales,sales,
+T1761,Q353,test,MSL,full,A B C D E Protocol
+T1762,Q353,test,MSL,without_C,A B D E Protocol
+T1763,Q353,test,MSL,review_only,A B C
+T1764,Q353,test,MSL,journal_plan,E Protocol
+T1765,Q353,test,sales,sales,
+T1766,Q354,test,MSL,full,A B C D E Protocol
+T1767,Q354,test,MSL,without_C,A B D E Protocol
+T1768,Q354,test,MSL,review_only,A B C
+T1769,Q354,test,MSL,journal_plan,E Protocol
+T1770,Q354,test,sales,sales,
+T1771,Q355,train,MSL,full,A B C D E Protocol
+T1772,Q355,train,MSL,without_C,A B D E Protocol
+T1773,Q355,train,MSL,review_only,A B C
+T1774,Q355,train,MSL,journal_plan,E Protocol
+T1775,Q355,train,sales,sales,
+T1776,Q356,train,MSL,full,A B C D E Protocol
+T1777,Q356,train,MSL,without_C,A B D E Protocol
+T1778,Q356,train,MSL,review_only,A B C
+T1779,Q356,train,MSL,journal_plan,E Protocol
+T1780,Q356,train,sales,sales,
+T1781,Q357,train,MSL,full,A B C D E Protocol
+T1782,Q357,train,MSL,without_C,A B D E Protocol
+T1783,Q357,train,MSL,review_only,A B C
+T1784,Q357,train,MSL,journal_plan,E Protocol
+T1785,Q357,train,sales,sales,
+T1786,Q358,train,MSL,full,A B C D E Protocol
+T1787,Q358,train,MSL,without_C,A B D E Protocol
+T1788,Q358,train,MSL,review_only,A B C
+T1789,Q358,train,MSL,journal_plan,E Protocol
+T1790,Q358,train,sales,sales,
+T1791,Q359,train,MSL,full,A B C D E Protocol
+T1792,Q359,train,MSL,without_C,A B D E Protocol
+T1793,Q359,train,MSL,review_only,A B C
+T1794,Q359,train,MSL,journal_plan,E Protocol
+T1795,Q359,train,sales,sales,
+T1796,Q360,train,MSL,full,A B C D E Protocol
+T1797,Q360,train,MSL,without_C,A B D E Protocol
+T1798,Q360,train,MSL,review_only,A B C
+T1799,Q360,train,MSL,journal_plan,E Protocol
+T1800,Q360,train,sales,sales,

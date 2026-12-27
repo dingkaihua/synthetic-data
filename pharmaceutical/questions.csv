@@ -1,0 +1,361 @@
+question_id,family_id,split,language,question
+Q001,F01,train,technical,"Which NAVIGATOR protocol identifier, revision and table locate the prespecified endpoints?"
+Q002,F01,train,technical,"I have registry ID NCT03347279. What is the sponsor’s protocol code and version, and where are its objectives tabulated?"
+Q003,F01,train,technical,"Please identify the protocol version and page range for NAVIGATOR Table 3, including the study code."
+Q004,F01,train,plain,"Which study plan should I pull up, and which pages show what the researchers set out to measure?"
+Q005,F01,train,plain,The handout says NAVIGATOR. Can you find the code and edition of the study plan and point me to the table of goals?
+Q006,F01,train,plain,I need the study plan’s own reference number and version for my notes. Where in that copy are the goals listed?
+Q007,F02,train,technical,"Which NAVIGATOR protocol table distinguishes AAER, time to first exacerbation and the event-free proportion?"
+Q008,F02,train,technical,"In the prespecified outcomes, how are recurrent events, first-event timing and participants without events separated?"
+Q009,F02,train,technical,"Locate the three exacerbation endpoints in the trial design record. Which measures use event frequency, timing or participant shares?"
+Q010,F02,train,plain,"In the study plan, did they track how often attacks happened, when the first one happened and who had none?"
+Q011,F02,train,plain,"Find the part of the study plan that separates repeat flare-ups, the wait for the first flare-up and people who stayed free of them."
+Q012,F02,train,plain,"I am writing three headings for the planned measures. Which heading covers repeat attacks, which covers time and which counts people?"
+Q013,F03,train,technical,Please pair the protocol’s AAER definition with the reported 52-week rate ratio for baseline eosinophils <300 cells/µL.
+Q014,F03,train,technical,"Where is the annualized exacerbation endpoint specified, and what RR was observed below 300 eosinophils per microliter at baseline?"
+Q015,F03,train,technical,"For the blood eosinophil subgroup below 300 cells/µL, link the protocol definition of annual event frequency to the study's observed rate ratio."
+Q016,F03,train,plain,"Where did the plan say it would count repeat attacks, and what rate ratio did the study find for people starting below 300 blood eosinophils per microliter?"
+Q017,F03,train,plain,I need both the original plan for measuring yearly flare-ups and the result comparing their frequency in the group under 300 blood eosinophils per microliter.
+Q018,F03,train,plain,Can you show me the study plan and the actual comparison of how often attacks happened in a year for people whose starting blood count was below 300 eosinophils per microliter?
+Q019,F04,test,technical,"For the full cohort, pair the prespecified time-to-first-exacerbation endpoint with its estimated hazard ratio."
+Q020,F04,test,technical,"Which protocol passage defines first-event timing, and what was the overall NAVIGATOR HR for that outcome?"
+Q021,F04,test,technical,Cite the design record for time to first exacerbation alongside its observed 52-week hazard ratio in all participants.
+Q022,F04,test,plain,Did the plan track how long people waited for their first attack? Show me both the plan and the number comparing the two groups for that measure across the whole trial.
+Q023,F04,test,plain,"Find the planned measure of when the first flare-up happened, then show me the figure for that comparison in everyone studied."
+Q024,F04,test,plain,Where can I see what the researchers intended to track about the first attack and how the groups actually compared on that timing overall?
+Q025,F05,train,technical,Provide the protocol entry for the event-free proportion and the observed arm percentages in the subgroup with baseline eosinophils <300 cells/µL.
+Q026,F05,train,technical,How did the study plan handle zero exacerbations? Cite the design and the reported event-free percentages below 300 blood eosinophils per microliter.
+Q027,F05,train,technical,I need the prespecified no-event outcome and the paired subgroup percentages at 52 weeks for baseline blood eosinophils under 300 cells/µL.
+Q028,F05,train,plain,Did the study plan count people with no flare-ups? What percentage of each group had none among people who began below 300 blood eosinophils per microliter?
+Q029,F05,train,plain,Please show me the plan to track people who had no attacks and the two percentages they reported for people starting under 300 eosinophils per microliter of blood.
+Q030,F05,train,plain,I want to check the original plan against the results. What share in each group below the starting blood count of 300 eosinophils per microliter went a year without a flare-up?
+Q031,F06,development,technical,Which protocol outcome corresponds to the overall NAVIGATOR rate ratio in the archived FDA label? Cite both entries and the estimate.
+Q032,F06,development,technical,Cross-reference the protocol’s annualized exacerbation endpoint with the full-population RR from labeling Table 4.
+Q033,F06,development,technical,Locate the planned AAER measure and the label’s 52-week rate ratio for the entire randomized comparison.
+Q034,F06,development,plain,Can you show me the study plan for counting repeat attacks and the number in the saved label comparing how often they happened across the whole trial?
+Q035,F06,development,plain,"What did the researchers plan to measure about yearly attack frequency, and what overall comparison appears on the label? I need a link to each."
+Q036,F06,development,plain,"Which planned measure matches the label’s yearly flare-up comparison for everyone in the study, and what number did the label report?"
+Q037,F07,test,technical,What AAER ratio and 95% CI were reported for NAVIGATOR participants with baseline blood eosinophils below 300 cells/µL?
+Q038,F07,test,technical,"For baseline eosinophils <300 cells per microliter, provide the 52-week exacerbation rate ratio with its confidence limits."
+Q039,F07,test,technical,"In NCT03347279, find the annualized asthma exacerbation rate ratio versus placebo for the <300 cells/µL subgroup, including the 95% interval."
+Q040,F07,test,plain,"For people starting with fewer than 300 blood eosinophils per microliter, what number compares the rate of flare-ups over a year? What range goes with it?"
+Q041,F07,test,plain,How often did attacks happen on the study drug compared with placebo for people below 300 eosinophils per microliter of blood at the start? I need the ratio and its uncertainty.
+Q042,F07,test,plain,"Among people whose starting blood count was under 300 eosinophils per microliter, how did the groups compare on yearly attack frequency? Please include both ends of the reported range."
+Q043,F08,development,technical,How many participants per arm contributed to the FDA review’s AAER analysis for baseline eosinophils <300 cells/µL?
+Q044,F08,development,technical,Please recover the treatment and placebo denominators from the subgroup rate analysis in review Table 29.
+Q045,F08,development,technical,"What were the two sample sizes in the low-count row of the FDA’s annualized exacerbation rate table, below 300 blood eosinophils per microliter?"
+Q046,F08,development,plain,How many people were in each group in the review’s yearly attack analysis for those starting below 300 blood eosinophils per microliter?
+Q047,F08,development,plain,Can you check the comparison of yearly flare-ups in the review and tell me how many people per side started below 300 eosinophils per microliter?
+Q048,F08,development,plain,I’m looking at the review’s table about how often attacks happened. What group sizes does it give for people below 300 blood eosinophils per microliter at the start?
+Q049,F09,test,technical,Find the printed page and table in FDA’s BLA review that report the <300 cells/µL subgroup AAER ratio and its 95% CI.
+Q050,F09,test,technical,Which FDA review table supports a rate ratio of 0.59 in patients with baseline blood eosinophils under 300 cells/µL? Verify the page and confidence limits.
+Q051,F09,test,technical,"I need an agency review citation, complete with printed page, for the annual exacerbation rate ratio and interval in the subgroup below 300 eosinophils per microliter."
+Q052,F09,test,plain,Which page and table of the FDA review should I show for how often people below 300 blood eosinophils per microliter had attacks? Include the comparison and its range.
+Q053,F09,test,plain,I want to bookmark the agency review at the exact spot giving the yearly attack rate ratio and its uncertainty for people who started below 300 eosinophils per microliter of blood.
+Q054,F09,test,plain,"Can you give me the review’s page, table number and result for the yearly flare-up comparison under 300 blood eosinophils per microliter, including how uncertain it was?"
+Q055,F10,train,technical,What arm-specific annualized exacerbation rates did the journal abstract report in the baseline blood eosinophil subgroup <300 cells/µL?
+Q056,F10,train,technical,Recover the published AAER estimates for tezepelumab and placebo separately among participants starting below 300 eosinophils per microliter.
+Q057,F10,train,technical,Which two annual rate estimates appear under Results in the NEJM abstract for baseline eosinophils below 300 cells/µL?
+Q058,F10,train,plain,"For people starting below 300 blood eosinophils per microliter, how many attacks per year did the paper report on the study drug and on placebo?"
+Q059,F10,train,plain,The paper gives one yearly flare-up rate for each group below 300 blood eosinophils per microliter. What were those two numbers and which one belongs to which group?
+Q060,F10,train,plain,Could you pull the journal summary with the average number of attacks per year on each side for the people with fewer than 300 blood eosinophils per microliter at the start?
+Q061,F11,train,technical,"From the paper’s <300 cells/µL subgroup estimates, calculate the absolute annualized exacerbation rate difference as placebo minus tezepelumab."
+Q062,F11,train,technical,How many exacerbations per year separate the two published AAER estimates for the lower blood eosinophil group? Use placebo as the minuend.
+Q063,F11,train,technical,"Using the journal’s arm-level rates in participants with baseline eosinophils under 300, what is the absolute gap in yearly events?"
+Q064,F11,train,plain,Could you subtract the yearly attack rate on the study drug from the placebo rate in the paper’s under-300 group?
+Q065,F11,train,plain,I’m after a difference in attacks per year. What do the published numbers for people starting below 300 blood eosinophils per microliter give if you take the smaller rate from the larger?
+Q066,F11,train,plain,"In the journal summary for the lower-count group, how far apart were the two groups in yearly flare-ups? State the difference in attacks per year."
+Q067,F12,train,technical,Do the FDA review and the NEJM abstract agree on the <300 cells/µL AAER ratio and 95% CI? Verify their trial identifiers.
+Q068,F12,train,technical,Cross-check the lower-eosinophil rate ratio and confidence bounds in the regulatory review against the published abstract. Are these independent trials?
+Q069,F12,train,technical,"Trace the subgroup AAER comparison across review Table 29 and the journal. Do the estimate, interval and registry number match?"
+Q070,F12,train,plain,"The review and the paper both mention a yearly rate for people starting below 300. Do the comparisons and ranges match, and are they reporting the same study?"
+Q071,F12,train,plain,"I have two copies of the result for repeat attacks in the lower-count group, one from FDA’s review and one from the journal. Are these separate studies or the same result in two places?"
+Q072,F12,train,plain,Could you check the numbers and trial number in both the review and the paper before I tell the group that two studies found the same yearly attack result below 300?
+Q073,F13,train,technical,What is the 52-week HR and 95% CI for time to first asthma exacerbation among all NAVIGATOR participants?
+Q074,F13,train,technical,Verify the full-population estimate and interval for the first-exacerbation hazard ratio versus placebo.
+Q075,F13,train,technical,Find the overall hazard ratio with both confidence bounds for the time-to-first-event analysis.
+Q076,F13,train,plain,"For everyone in the study, what was the figure comparing when the first attack happened? What range did the authors give for it?"
+Q077,F13,train,plain,I need the number about the wait until a first flare-up across the whole trial. Can you also find its lower and upper limits?
+Q078,F13,train,plain,How did the groups compare on the timing of the first asthma attack overall? Please give the measure used and the range around that number.
+Q079,F14,development,technical,"According to the archived FDA label, what was the overall NAVIGATOR AAER ratio and 95% confidence interval?"
+Q080,F14,development,technical,Retrieve the full-population rate ratio and limits for clinically significant exacerbations over 52 weeks from the labeling table.
+Q081,F14,development,technical,"Check the NAVIGATOR row in the historical label for the annualized exacerbation rate ratio in all participants, including the CI."
+Q082,F14,development,plain,What does the saved label say about how often attacks happened over one year across the whole study? I need the comparison and its range.
+Q083,F14,development,plain,"Could you show me the whole-group comparison for yearly flare-ups from the label, along with its upper and lower limits?"
+Q084,F14,development,plain,"The label has a section about attacks during the study. What ratio did it report for everyone, and how uncertain was it?"
+Q085,F15,train,technical,"For baseline eosinophils <300 cells/µL, report the subgroup's event-free counts and percentages by randomized arm."
+Q086,F15,train,technical,Which row reports the number and percentage of participants without a single asthma exacerbation at 52 weeks in the under-300 subgroup?
+Q087,F15,train,technical,Find the zero-exacerbation n and percent for tezepelumab versus placebo among those starting below 300 blood eosinophils per microliter.
+Q088,F15,train,plain,"Of the people who started with a count below 300, how many in each group had no attacks over the year? What share was that?"
+Q089,F15,train,plain,How many people in the lower-count group went the full study without a flare-up on the drug and on placebo? Please show the numbers and percentages.
+Q090,F15,train,plain,I need to label two bars for people with no attacks in the under-300 group. What totals and shares should go next to each bar?
+Q091,F16,train,technical,What is the between-arm difference in the number of people with zero exacerbations below 300 cells/µL? Subtract placebo from tezepelumab.
+Q092,F16,train,technical,Compute the absolute event-free participant count difference from Table 33’s lower-eosinophil row.
+Q093,F16,train,technical,"For the subgroup with baseline blood eosinophils <300, what is the raw difference in event-free counts, active arm minus control?"
+Q094,F16,train,plain,How many more people in the lower-count group had no attacks on the study drug than on placebo? Give me a head count.
+Q095,F16,train,plain,"In the under-300 group, what do you get if you subtract the number of people on placebo who had no attacks from the number on the drug who had none?"
+Q096,F16,train,plain,"I am checking a head count for people who went a year without a flare-up. How far apart were the two groups below 300, in people?"
+Q097,F17,test,technical,"For each arm below 300 cells/µL, use independently verified rate-table denominators and zero-event counts to derive the counts with at least one exacerbation."
+Q098,F17,test,technical,Reconcile Tables 29 and 33 for the lower-count group. How many participants in each arm experienced one or more attacks?
+Q099,F17,test,technical,Use the FDA review’s subgroup sample sizes and the event-free table together. Derive the number with ≥1 exacerbation per arm.
+Q100,F17,test,plain,Can you check the group sizes in the yearly rate table and then use the no-attack table to count people who had an attack on each side below 300?
+Q101,F17,test,plain,"For people starting below 300, how many on the drug and how many on placebo had a flare-up? Cross-check the group sizes in the review’s other table."
+Q102,F17,test,plain,I need the number who had at least one flare-up in each group. Please tie the lower-count row with no attacks back to the group sizes in the yearly attack table.
+Q103,F18,train,technical,Do the event-free percentages in Table 33 round correctly when you use the independent subgroup denominators in Table 29?
+Q104,F18,train,technical,Validate the reported zero-exacerbation percentages for baseline blood eosinophils <300 cells/µL against the separate rate-analysis sample sizes.
+Q105,F18,train,technical,Check the rounding of both event-free shares by reconciling the no-event numerators with the FDA review’s annual-rate denominator row.
+Q106,F18,train,plain,Do the percentages for people with no flare-ups below 300 make sense if you divide each count by the group size from the other table?
+Q107,F18,train,plain,The review rounds both no-attack percentages to whole numbers. Can you use the yearly attack table to verify both group sizes and check the rounding?
+Q108,F18,train,plain,Can you check the math on the lower-count row for people with no attacks? Please take the totals from the review’s table of yearly rates.
+Q109,F19,development,technical,Convert the historical label’s overall 52-week AAER ratio into a relative rate reduction versus placebo.
+Q110,F19,development,technical,"For all NAVIGATOR participants, what percentage decrease in the annualized exacerbation rate corresponds to the rate ratio in label Table 4?"
+Q111,F19,development,technical,"I need the relative change in the trial-wide rate of exacerbations, computed as one minus the reported label ratio."
+Q112,F19,development,plain,"How much lower was the rate of yearly attacks across everyone in the trial, as a percentage calculated from the label?"
+Q113,F19,development,plain,The label gives a ratio for all participants. What percentage drop in how often flare-ups occurred does that ratio describe?
+Q114,F19,development,plain,Can you turn the label’s whole-study comparison of yearly attack frequency into the percentage by which the rate went down?
+Q115,F20,development,technical,Identify the archived U.S. labeling reference and section for the overall AAER table and locate the figure for narrower baseline biomarker groups.
+Q116,F20,development,technical,"Which label version and table cover NAVIGATOR overall, and which figure is signposted for the finer subgroup breakdown?"
+Q117,F20,development,technical,Please give the document reference number and locations for overall and stratified rate results within the historical prescribing information.
+Q118,F20,development,plain,"I’m bookmarking the saved label. Which copy is it, where is the broad result and which figure should I check for smaller groups?"
+Q119,F20,development,plain,"Can you point me to the label’s reference number, the table for everyone and the figure that splits the study into smaller groups?"
+Q120,F20,development,plain,Which version of the label is on file here? I need the location of the main attack rate table and the chart for a closer look by starting count.
+Q121,F21,test,technical,"Disambiguate the two 0.59 estimates in NAVIGATOR by reporting each endpoint, population and confidence interval."
+Q122,F21,test,technical,I have an AAER ratio and a first-exacerbation hazard ratio that both read 0.59. Which cohort and interval belong to each?
+Q123,F21,test,technical,Match 0.59 (0.46–0.75) and 0.59 (0.50–0.70) to the correct populations and outcome measures.
+Q124,F21,test,plain,There are two 0.59s in my notes. Which was about repeat attacks and which was about the first one? Tell me who each number describes and its range.
+Q125,F21,test,plain,"Two results have the same number but different ranges. Can you sort out the one about how often attacks happen from the one about when they first happen, and tell me who was included?"
+Q126,F21,test,plain,"I copied 0.59 twice. Could you put the correct group, question and upper and lower limits next to each copy?"
+Q127,F22,development,technical,Compare the 52-week AAER ratio in the overall label population with the ratio for baseline eosinophils <300 cells/µL.
+Q128,F22,development,technical,Which AAER point estimate applies to all participants and which to the under-300 subgroup? Cite one record per population.
+Q129,F22,development,technical,Reconcile the two annualized rate ratios of 0.44 and 0.59. How do their analysis populations differ?
+Q130,F22,development,plain,I saw two different comparisons for the number of attacks per year. Which one is for everyone and which is for people below 300?
+Q131,F22,development,plain,Can you put the yearly flare-up ratio for all participants beside the one for those with fewer than 300 blood eosinophils per microliter at the start?
+Q132,F22,development,plain,Please check whether my note assigns 0.44 and 0.59 to the right groups. Both entries concern how often attacks happened over the year.
+Q133,F23,test,technical,"Report the overall NAVIGATOR rate ratio and first-event hazard ratio, with a separate 95% CI for each."
+Q134,F23,test,technical,"For the full study population, compare AAER and time to first exacerbation by naming the correct effect measure, estimate and bounds."
+Q135,F23,test,technical,"Which full-cohort estimate and interval concern repeated events, and which concern the hazard of a first attack?"
+Q136,F23,test,plain,"Across the whole trial, what comparison and range go with how often attacks happened, and what comparison and range go with the wait for a first attack?"
+Q137,F23,test,plain,I am making two rows for everyone studied. Can you fill in the numbers and ranges for repeat attacks in one and timing of the first attack in the other?
+Q138,F23,test,plain,"For all participants together, can you find both the yearly attack comparison and the first-attack timing comparison, with the uncertainty around each?"
+Q139,F24,train,technical,"Which population underlies the reported hazard ratio for first exacerbation, and which population underlies the 167 versus 127 event-free counts?"
+Q140,F24,train,technical,Check whether the time-to-first-event result and the event-free counts in the supplied review excerpts share a denominator population.
+Q141,F24,train,technical,"In the FDA review, distinguish the group with the 0.59 first-event HR from the group for which event-free counts 167 and 127 are shown."
+Q142,F24,train,plain,Do the first-attack timing number and the counts of 167 and 127 people with no attacks describe the same group?
+Q143,F24,train,plain,I have one figure about when people first had an attack and two counts for people with none. Who was included in each result?
+Q144,F24,train,plain,The review discusses the first flare-up on one page and people who went without one on another. Which result covers everyone and which covers a smaller group?
+Q145,F25,train,technical,"For the <300 cells/µL subgroup, pair the published AAER in each arm with the corresponding event-free percentage in the FDA review."
+Q146,F25,train,technical,Build a two-arm summary of journal annual rates and FDA zero-event shares below 300 blood eosinophils per microliter.
+Q147,F25,train,technical,"Within the same low-eosinophil group, match 1.02 and 1.73 annual events to their arm-specific proportions free of exacerbations."
+Q148,F25,train,plain,"Among people starting below 300, what yearly attack rate and what percentage with no attacks go with each group?"
+Q149,F25,train,plain,Can you put each group’s yearly number of attacks from the paper next to its share of people with no attacks from the review? Use the lower-count group.
+Q150,F25,train,plain,I want one row for the study drug and another for placebo below 300. Add the published yearly rate and the percentage of people who had no flare-ups to each.
+Q151,F26,development,technical,"What does the label’s 0.44 refer to, and what does the 41% placebo entry in the event-free table describe?"
+Q152,F26,development,technical,Audit a chart that places the full-cohort annualized rate ratio next to the lower-eosinophil placebo event-free percentage. Identify each quantity.
+Q153,F26,development,technical,Use the archived label and the event-free subgroup row to distinguish a 0.44 ratio from a 41% participant share.
+Q154,F26,development,plain,My slide puts 0.44 next to 41%. Which number compares yearly attack rates across the whole study and which describes people on placebo with no attacks?
+Q155,F26,development,plain,What exactly is being counted in the label’s 0.44 and the review’s 41% on placebo? Please spell out who each number refers to.
+Q156,F26,development,plain,I’m worried two numbers ended up under the same heading. Can you check what 0.44 on the label and 41% in the no-attack table each mean?
+Q157,F27,train,technical,Locate the <300 AAER analysis sample sizes and the overall time-to-first-event estimate in the same regulatory review. Include printed pages.
+Q158,F27,train,technical,Which review pages give the denominators for the annual rate subgroup and the hazard ratio for first exacerbation in the entire cohort?
+Q159,F27,train,technical,"For my FDA page index, identify the two arm sizes in the subgroup rate table and the trial-wide first-event HR from the later paragraph."
+Q160,F27,train,plain,"I need two bookmarks in the FDA review. Where are the group sizes for the yearly attack analysis below 300, and where is the result for when everyone’s first attacks occurred?"
+Q161,F27,train,plain,"Could you find the printed page for the size of each lower-count group in the review’s rate table, then the page with the number comparing first-attack timing overall?"
+Q162,F27,train,plain,Please give me the FDA page numbers and values for how many people were on each side of the under-300 rate comparison and the timing of the first flare-up across everyone.
+Q163,F28,train,technical,Check the denominator provenance of the overall labeled AAER result against the review's <300 annual-rate sample sizes. Can those subgroup counts label the overall estimate?
+Q164,F28,train,technical,Identify the population for the label’s 0.44 and verify the population behind the two 309s in FDA Table 29. May I combine them in a single row?
+Q165,F28,train,technical,Is 309 per arm an appropriate sample label for the full-cohort RR of 0.44? Verify the populations in the FDA labeling and the review.
+Q166,F28,train,plain,Someone put 309 people per side beside the whole-study attack ratio on the label. Can you check both sources to see whether the headings line up?
+Q167,F28,train,plain,Does the label’s result for everyone belong alongside the group sizes from the review’s lower-count row? Show me who each record covers.
+Q168,F28,train,plain,My draft pairs the 0.44 comparison with two groups of 309. Can you check the label and the review to see if those numbers describe the same people?
+Q169,F29,train,technical,Does dividing 1.02 by 1.73 reproduce the overall AAER ratio in the archived FDA label? Check the journal and label populations.
+Q170,F29,train,technical,Trace the journal’s two subgroup annualized rates and the label’s full-cohort 0.44. Are those rates the labeled comparison’s inputs?
+Q171,F29,train,technical,Can the lower-eosinophil rates printed in NEJM be substituted for the overall population in the historical label? Identify the relevant numbers and scopes.
+Q172,F29,train,plain,My notes show yearly rates of 1.02 and 1.73 next to 0.44 on the label. Can you check the paper and label to see whether those belong together?
+Q173,F29,train,plain,I’m trying to use the two yearly rates from the paper’s under-300 group to explain the label’s figure for everyone. Who do those numbers actually describe?
+Q174,F29,train,plain,Do the two attack rates in the journal’s lower-count result explain the label’s overall ratio? Give me the figures from each source and their groups.
+Q175,F30,train,technical,"Populate three audit rows with the overall AAER ratio, the overall first-exacerbation HR and the lower-eosinophil event-free percentages by arm."
+Q176,F30,train,technical,Which labeled rate estimate and review entries supply the two full-population outcomes and the subgroup’s no-event shares? Report all three comparisons.
+Q177,F30,train,technical,"I need the overall annual rate ratio from the label, the trial-wide first-event estimate and the under-300 percentages without events in the review."
+Q178,F30,train,plain,"Please find the whole-study numbers for attack frequency and when attacks started, plus the shares below 300 who went a year without any."
+Q179,F30,train,plain,"Can you fill three blanks for me? I need the overall comparison of yearly attacks, the one about time to first attack for everyone and the percentages with none in the lower-count group."
+Q180,F30,train,plain,"I’m making a three-line handout from the label and review. What numbers go with repeat attacks overall, the first attack overall and people below 300 who had no attacks on each side?"
+Q181,F31,train,technical,"Map the subgroup AAER ratio, the overall time-to-first-event HR and the subgroup event-free counts to three printed pages of the original FDA review."
+Q182,F31,train,technical,"For a review-only appendix, identify the annual rate result below 300, the full-cohort first-event estimate and the zero-exacerbation counts below 300 with their exact locations."
+Q183,F31,train,technical,"Which three pages of the BLA review support the lower-group rate comparison, whole-study first-event comparison and lower-group no-event head counts? Include all estimates."
+Q184,F31,train,plain,"I need three page numbers from the FDA review and the numbers beside them. How often did attacks happen below 300, when did they first happen overall and how many people below 300 had none?"
+Q185,F31,train,plain,"Please stick to the agency review. Can you match the pages for repeat attacks in the lower-count group, the first attack for everyone and the number of people with no attacks in the lower-count group?"
+Q186,F31,train,plain,I want to mark up one FDA file with the two different 0.59 results and the counts for people below 300 who had no flare-ups. Which page goes with each result?
+Q187,F32,train,technical,"Reconcile three AAER citations across the regulatory review, journal abstract and archived label. Identify duplicate subgroup estimates and the overall estimate."
+Q188,F32,train,technical,"Which of the FDA review, NEJM abstract and label entries describe the same subgroup rate ratio? Give one estimate and population for each source."
+Q189,F32,train,technical,Cross-check the annual exacerbation ratio in all three results documents. How many unique population-specific comparisons appear in these three extracts?
+Q190,F32,train,plain,"Can you sort the three yearly attack comparisons in the review, paper and label into ones for the lower-count group and ones for everyone?"
+Q191,F32,train,plain,"I have three sources for how often attacks happened in a year. Check the agency review, journal summary and label, then tell me which give the same number for the same people."
+Q192,F32,train,plain,"What yearly rate comparison does each of the review, paper and label provide? I want to avoid counting the same lower-count result twice."
+Q193,F33,train,technical,"Use the protocol to distinguish the planned annual rate and first-event measures, then map the two observed 0.59 estimates to those outcomes and populations."
+Q194,F33,train,technical,I need an endpoint crosswalk from the design record to both 0.59 results. Which planned outcome and cohort go with each estimate?
+Q195,F33,train,technical,Cite the prespecified rate and time outcomes alongside the observed under-300 AAER ratio and the first-exacerbation HR across all patients.
+Q196,F33,train,plain,"Could you show the part of the plan that separates how often from how soon, then point to the two places where the study reported 0.59 for different groups?"
+Q197,F33,train,plain,"I want the original study plan plus both results written as 0.59. Which planned question does each number answer, and for whom?"
+Q198,F33,train,plain,Can you match the two identical numbers in the results to the study plan’s descriptions of repeat attacks and time to a first attack? Please include the groups.
+Q199,F34,train,technical,"Cite the planned event-free endpoint, the independent rate-analysis subgroup denominators and the observed zero-event counts needed to derive the under-300 counts with any event."
+Q200,F34,train,technical,Link the protocol’s no-exacerbation outcome to Tables 29 and 33. How many participants per lower-count arm had at least one exacerbation?
+Q201,F34,train,technical,"For the <300 cohort, document the prespecified event-free measure and use both FDA denominator and outcome rows to calculate the counts with ≥1 event."
+Q202,F34,train,plain,"Please show me where the plan lists people with no attacks, then check the group sizes and the no-attack counts in the review to work out who had at least one below 300."
+Q203,F34,train,plain,I need a trail from the study plan to the two review tables. How many people in each lower-count group had a flare-up after you subtract those with none from the verified totals?
+Q204,F34,train,plain,"What was the plan’s measure for people without attacks? Find the group sizes in the rate table and the counts in the no-attack table, then calculate how many below 300 had any."
+Q205,F35,test,technical,"For the full cohort, cross-reference the protocol’s rate and time-to-first-event definitions with the two corresponding observed ratios."
+Q206,F35,test,technical,Match the overall AAER ratio and the overall first-exacerbation HR to their planned measures in protocol Table 3. Cite both results.
+Q207,F35,test,technical,Show how the trial-wide rate comparison and first-event comparison map back to the study design. Include each effect estimate and the relevant protocol locator.
+Q208,F35,test,plain,"Could you show me what the plan said about repeat attacks and first attacks, along with the actual comparison for each in everyone studied?"
+Q209,F35,test,plain,"I need the study plan and two numbers from the results. For everyone, how did the groups compare on how often attacks happened and on the time to the first one?"
+Q210,F35,test,plain,Please link the whole-study results for attack frequency and first-attack timing to the corresponding entries in the original plan.
+Q211,F36,train,technical,Verify the shared registry ID between the sponsor’s protocol and the NEJM abstract reporting subgroup rates. Supply the protocol code and journal locator.
+Q212,F36,train,technical,Link the D5180C00007 design record to the article with the two arm-specific AAERs using NCT identification. Which publication entry matches?
+Q213,F36,train,technical,Which protocol revision and published abstract can be joined on the NAVIGATOR registry number? Report the key and both document references.
+Q214,F36,train,plain,Can you use the study number to connect the original plan with the journal summary that lists the two yearly attack rates? Tell me which records match.
+Q215,F36,train,plain,"I want to file the study plan and the paper together. Which registration number do they share, and how can I find each one again?"
+Q216,F36,train,plain,I found the paper about yearly flare-ups and a study plan with a sponsor code. Can you match them by their registration number and identify both copies?
+Q217,F37,test,technical,Translate the 52-week AAER ratio for baseline eosinophils below 300 cells/µL into the relative percentage reduction in event rate.
+Q218,F37,test,technical,"For the lower-eosinophil analysis, calculate one minus the rate ratio. What percent reduction in annualized event frequency does that represent?"
+Q219,F37,test,technical,Is a subgroup rate ratio of 0.59 equivalent to a 59% relative reduction? Use the reported endpoint and show the calculation.
+Q220,F37,test,plain,"For people starting below 300, what percentage drop in how often attacks happened does the yearly comparison represent?"
+Q221,F37,test,plain,I see 0.59 for repeat attacks in the lower-count group. What percent lower is the attack rate when you turn that ratio into a change?
+Q222,F37,test,plain,Can you express the under-300 group’s yearly attack ratio as a percentage decrease in the rate? I want to check my subtraction.
+Q223,F38,test,technical,"Calculate and compare the widths of the 95% intervals for the subgroup AAER ratio and the overall first-exacerbation HR, both reported as 0.59."
+Q224,F38,test,technical,"For each of the two 0.59 measures, what is the arithmetic difference between the upper and lower confidence bounds on the reported ratio scale?"
+Q225,F38,test,technical,Use the confidence limits around the two 0.59 estimates to calculate each interval span. Keep the distinct outcomes labeled.
+Q226,F38,test,plain,"Both comparisons say 0.59. For each one, what’s the distance from the bottom of its range to the top? Label the two ranges."
+Q227,F38,test,plain,How wide are the two ranges printed beside 0.59? Work out the difference between the ends of each range and say which result goes with it.
+Q228,F38,test,plain,Can you subtract the lower number from the upper number around each 0.59? Keep the yearly rate and first-attack timing results separate.
+Q229,F39,development,technical,Do the reported 95% confidence intervals for the under-300 and overall AAER ratios overlap numerically? Give the overlapping range if any.
+Q230,F39,development,technical,Calculate the intersection of the two annual rate ratio intervals for the full cohort and the low-eosinophil subgroup.
+Q231,F39,development,technical,Compare the confidence bounds on the overall and <300 cells/µL annualized rate ratios. Which interval values are common to both?
+Q232,F39,development,plain,"For the yearly attack ratios, does any part of the range for everyone overlap with the range below 300? Where does it start and end?"
+Q233,F39,development,plain,I’m drawing the two uncertainty bars for annual attacks in the full study and the lower-count group. What stretch of the line will the two bars share?
+Q234,F39,development,plain,"Can you look at the upper and lower numbers around both yearly rate comparisons, for everyone and for people below 300, and mark the part they have in common?"
+Q235,F40,train,technical,"Using only the published abstract, divide the two rounded AAER estimates for the subgroup below 300 and compare that quotient to the reported rate ratio."
+Q236,F40,train,technical,Does the ratio of the journal’s rounded tezepelumab and placebo annual rates for low eosinophils approximate the reported RR to two decimals?
+Q237,F40,train,technical,"Perform a transcription check on the subgroup journal entry. What is the active-to-placebo quotient of the two displayed rates, and does it round to the published estimate?"
+Q238,F40,train,plain,"If I divide the yearly attack rate for the study drug by the one for placebo in the paper’s lower-count group, how close does it come to the printed ratio?"
+Q239,F40,train,plain,Can you use the two yearly rates from the journal summary below 300 to check my calculator? Compare the result of dividing them with the number in the paper.
+Q240,F40,train,plain,The paper gives two rounded rates for people below 300. Does the study drug’s rate divided by the placebo rate match the ratio on the page to two decimal places?
+Q241,F41,train,technical,Separate the relative reduction implied by the subgroup AAER ratio from the rounded placebo event-free percentage in the same subgroup. Why do both read 41%?
+Q242,F41,train,technical,Audit two 41% entries for participants below 300 cells/µL. Which is computed from a rate ratio and which is an observed arm share?
+Q243,F41,train,technical,Can the 41% lower annual rate and the 41% placebo no-event figure be assigned distinct numerators and denominators in the lower-eosinophil analysis?
+Q244,F41,train,plain,One slide says 41% fewer attacks per year and another says 41% of the placebo group had none. Can you show how both numbers arise for the lower-count group?
+Q245,F41,train,plain,"I wrote 41% twice for people below 300. Which figure comes from comparing yearly rates, and which describes people on placebo who went without an attack?"
+Q246,F41,train,plain,Please explain the two 41% figures below 300. I need to know how one was calculated from the yearly attack comparison and where the other appears in the no-attack table.
+Q247,F42,train,technical,Combine the journal subgroup AAERs with verified counts of participants experiencing ≥1 exacerbation. Use both FDA denominator and event-free tables.
+Q248,F42,train,technical,"Produce an arm-level audit below 300 cells/µL showing NEJM annual rates and derived participant counts with any event, with group sizes verified from Table 29."
+Q249,F42,train,technical,"For each lower-count arm, pair the published repeat-event rate with the complement of the FDA’s no-event count. Show where the denominator was checked separately."
+Q250,F42,train,plain,I need two numbers per side below 300. Show the paper’s yearly attack rate and how many people had an attack after checking the totals and no-attack rows in both review tables.
+Q251,F42,train,plain,Can you find the published yearly rates and work out how many people in each lower-count group had at least one flare-up? Check the totals separately in the review’s rate table.
+Q252,F42,train,plain,"For the group below 300, please use the paper for how often attacks happened. Then use the group-size table and the no-attack table to count people who had any."
+Q253,F43,train,technical,"Identify the full cohort’s two different ratios and the lower-eosinophil subgroup’s rate ratio. Match 0.44, 0.59 and 0.59 to the three endpoints and populations."
+Q254,F43,train,technical,Provide the overall and <300 AAER contrasts alongside the overall hazard ratio for time to first exacerbation.
+Q255,F43,train,technical,Build a three-row estimate table from both population-specific annual rate ratios and the full-cohort first-event HR. Include measure names.
+Q256,F43,train,plain,"I see 0.44 once and 0.59 twice. Which go with yearly attacks overall, yearly attacks below 300 and how soon everyone’s first attack happened?"
+Q257,F43,train,plain,"Could you find the comparisons of yearly flare-ups in both the whole trial and the lower-count group, plus the timing of first flare-ups overall?"
+Q258,F43,train,plain,"Please label three numbers for my notes. Two compare how often attacks happened in different groups, and one compares when the first attack happened across the entire study."
+Q259,F44,train,technical,"Identify the prespecified recurring-event and zero-event outcomes, the published subgroup AAERs and the corresponding event-free percentages by arm."
+Q260,F44,train,technical,Connect the study design for frequency and event-free share to the journal’s lower-eosinophil annual rates and the FDA’s no-event percentages.
+Q261,F44,train,technical,Match two entries from protocol Table 3 to NEJM’s arm-level rates and the review’s event-free shares for participants below 300 cells/µL.
+Q262,F44,train,plain,What did the study plan say about counting repeat attacks and counting people who had none? Please find the yearly rates in the paper and the no-attack percentages in the review for the lower-count group.
+Q263,F44,train,plain,"I want the plan and the results side by side. For each group below 300, give me the paper’s rate of attacks per year and the review’s share of people without any."
+Q264,F44,train,plain,"Find where the plan separated two questions about attacks. How often did they happen in the paper’s under-300 results, and what share went without an attack according to the review?"
+Q265,F45,train,technical,"For baseline blood eosinophils <300 cells/µL, retrieve both the AAER ratio versus placebo and a direct rate ratio versus another active asthma biologic."
+Q266,F45,train,technical,"I need two separate lower-eosinophil annualized rate contrasts, one placebo controlled and one head-to-head against an active treatment. Which estimates are available?"
+Q267,F45,train,technical,Report the subgroup rate ratio in NAVIGATOR and a second direct comparison against an alternative active therapy for the same endpoint and population.
+Q268,F45,train,plain,"Can you find how often attacks happened below 300 compared with placebo, and how the same drug compared directly with another active asthma drug?"
+Q269,F45,train,plain,"For people with a starting count below 300, do we have a number for the yearly attack rate against placebo and one from testing the drug against another treatment?"
+Q270,F45,train,plain,"I'm making two comparison columns for yearly flare-ups in the lower-count group. What number goes under placebo, and what number goes under a competing active drug tested head to head?"
+Q271,F46,train,technical,Supply the overall time-to-first-exacerbation hazard ratio and the median time in days to the first exacerbation in each arm.
+Q272,F46,train,technical,"For all participants, I need the relative hazard and the two median first-event times expressed in days. Which fields are supported?"
+Q273,F46,train,technical,Extract the whole-cohort HR and the arm-specific day at which half of participants had experienced a first exacerbation.
+Q274,F46,train,plain,"Can you give me the comparison for when the first attack happened across everyone, plus the day when half of each group had had an attack?"
+Q275,F46,train,plain,I need the number comparing first-attack timing and the middle waiting time in days for each group across the whole study.
+Q276,F46,train,plain,"How did the groups compare on the timing of a first flare-up overall? Also, after how many days had half the people in each group had one?"
+Q277,F47,test,technical,Give the <300 cells/µL event-free proportions by arm and the published 95% CI around each arm’s proportion.
+Q278,F47,test,technical,"For the lower-eosinophil subgroup, extract both percentages without an exacerbation and the reported confidence bounds on those individual percentages."
+Q279,F47,test,technical,Can you supply the under-300 no-event percentages with the original study’s confidence limits for each percentage?
+Q280,F47,test,plain,"What share on each side below 300 went without a flare-up, and what uncertainty range did the study print around each share?"
+Q281,F47,test,plain,I have spaces for two percentages of people with no attacks in the lower-count group and a range next to each. Which numbers are printed in the study?
+Q282,F47,test,plain,"For people below 300, find the percentages who had no attacks and any lower and upper limits that the authors actually reported for each of those percentages."
+Q283,F48,development,technical,I need the overall 52-week annualized rate ratio from the archived label and an equivalent observed 104-week ratio in NAVIGATOR.
+Q284,F48,development,technical,Pair the full-population labeling estimate for AAER at one year with the measured two-year ratio for the same comparison.
+Q285,F48,development,technical,Retrieve the trial-wide one-year attack rate ratio in Table 4 and the corresponding two-year follow-up estimate.
+Q286,F48,development,plain,What does the saved label say about how often attacks happened across the first year for everyone? Can I also have a matching result over two years?
+Q287,F48,development,plain,"I’m plotting the whole-study attack rate comparison after one year and after two. What number comes from the label for year one, and what is the two-year number?"
+Q288,F48,development,plain,The label has a yearly comparison for the whole group. Please find that figure alongside the number measured over twice as much time.
+Q289,F49,train,technical,What is the direct head-to-head AAER ratio for tezepelumab versus another active biologic in the full study population?
+Q290,F49,train,technical,Retrieve the 52-week exacerbation rate estimate comparing the study drug with an active non-placebo treatment.
+Q291,F49,train,technical,I need a direct active-comparator result for annualized attacks in NAVIGATOR overall. What effect size was reported?
+Q292,F49,train,plain,How often did people on the study drug have attacks compared with people given a different active asthma drug in the same trial?
+Q293,F49,train,plain,Can you find a number showing how the two active medicines compared head to head on yearly flare-ups across everyone?
+Q294,F49,train,plain,I’m looking for a direct comparison with another asthma medicine. What was the yearly attack ratio against that medicine for the whole group?
+Q295,F50,development,technical,What was the annual exacerbation rate ratio over 104 weeks among participants with baseline blood eosinophils <300 cells/µL?
+Q296,F50,development,technical,Retrieve the two-year AAER comparison specifically for the lower-eosinophil subgroup.
+Q297,F50,development,technical,"For the cohort below 300 blood eosinophils per microliter, what was the observed two-year rate ratio for recurrent exacerbations?"
+Q298,F50,development,plain,"For people who started below 300, how did yearly attack rates compare when the team followed them for two years?"
+Q299,F50,development,plain,I need the second-year follow-up for the lower-count group. What number compares attack rates over both years combined?
+Q300,F50,development,plain,Can you find a rate comparison for flare-ups over 104 weeks in the group below 300 at the start?
+Q301,F51,train,technical,Find the annualized exacerbation rate ratio and 95% CI specifically for baseline blood eosinophils <150 cells/µL.
+Q302,F51,train,technical,What is the numerical rate estimate versus placebo in the subset below 150 eosinophils per microliter at baseline?
+Q303,F51,train,technical,Extract the AAER ratio with confidence limits for the narrower <150 cells/µL stratum.
+Q304,F51,train,plain,How often did attacks happen on the study drug compared with placebo for people who started below 150 blood eosinophils per microliter? Include the range.
+Q305,F51,train,plain,I need the number for yearly flare-ups for people with a starting count under 150. Is that smaller group’s estimate here?
+Q306,F51,train,plain,Can you find the yearly rate ratio and its range when the starting blood eosinophil cutoff is 150 per microliter rather than 300?
+Q307,F52,train,technical,What pooled AAER ratio combines NAVIGATOR with a second independent randomized study?
+Q308,F52,train,technical,Locate a meta-analytic estimate of annual exacerbation rates using this trial and an independently enrolled comparator trial.
+Q309,F52,train,technical,"Can you report a combined annual attack rate ratio across at least two separate trial populations, including NCT03347279?"
+Q310,F52,train,plain,What is the combined yearly attack comparison from this study and a second study that enrolled different people?
+Q311,F52,train,plain,I need one overall number for repeat attacks from at least two separate trials together. Is there a pooled result here?
+Q312,F52,train,plain,Can you find a number that combines the yearly flare-up results from NAVIGATOR with those from a different group of study volunteers in another trial?
+Q313,F53,test,technical,What is the median number of days to the first asthma exacerbation in each treatment arm for the full population?
+Q314,F53,test,technical,"Retrieve the observed arm-level median first-event times, in days, across NAVIGATOR overall."
+Q315,F53,test,technical,"For each group, report the day by which half of all participants had their first exacerbation."
+Q316,F53,test,plain,How many days passed before half the people in each group had experienced an attack?
+Q317,F53,test,plain,Do the records give the middle waiting time in days for a first flare-up on the study drug and on placebo across everyone?
+Q318,F53,test,plain,I’m looking for two numbers in days. When did the first attack occur for the halfway person in each group in the whole study?
+Q319,F54,train,technical,Extract the overall percentages with zero exacerbations by treatment arm across all baseline blood eosinophil concentrations.
+Q320,F54,train,technical,"For the entire NAVIGATOR population, what were the arm-level event-free shares at 52 weeks?"
+Q321,F54,train,technical,"Report the proportions of participants without exacerbations for both arms, combining all baseline eosinophil strata."
+Q322,F54,train,plain,"Across everyone who took part, what percentage on each side went the year without an attack?"
+Q323,F54,train,plain,"Can you get me the two percentages with no flare-ups for all the people in the study, regardless of their starting blood count?"
+Q324,F54,train,plain,I need the whole study’s breakdown by group for people who had no attacks. What shares do the records give?
+Q325,F55,development,technical,"Within the <300 cells/µL subgroup, what was the HR for time to first asthma exacerbation with its 95% CI?"
+Q326,F55,development,technical,"Provide the first-event hazard ratio in participants with low baseline blood eosinophils, using a threshold of 300 cells per microliter."
+Q327,F55,development,technical,What estimate and confidence limits describe first-exacerbation timing specifically in the cohort below 300 eosinophils per microliter at baseline?
+Q328,F55,development,plain,"Among people starting below 300, what number compares the time to the first attack? Include the reported range."
+Q329,F55,development,plain,Do we have the first-attack timing comparison for just those with fewer than 300 blood eosinophils per microliter at the start?
+Q330,F55,development,plain,Please check how long people waited for a first flare-up in the lower-count group alone. What is the comparison between the two sides?
+Q331,F56,train,technical,Find the 52-week rate ratio for exacerbations requiring hospitalization among participants with baseline eosinophils <300 cells/µL.
+Q332,F56,train,technical,Does the available material report an inpatient-only exacerbation rate ratio for the lower-eosinophil subgroup?
+Q333,F56,train,technical,Retrieve the annualized attack rate comparison restricted to hospital admissions in the cohort below 300 blood eosinophils per microliter.
+Q334,F56,train,plain,"For people starting below 300, how often did a flare-up put someone in the hospital on the study drug compared with placebo?"
+Q335,F56,train,plain,Can you compare yearly rates of attacks that required a hospital stay for the lower-count group?
+Q336,F56,train,plain,I'm counting only attacks that led to a hospital admission. What is the comparison for those who started with fewer than 300 blood eosinophils per microliter?
+Q337,F57,development,technical,What is the AAER ratio specifically in participants aged 65 years and older?
+Q338,F57,development,technical,Locate the 52-week exacerbation rate comparison stratified to the ≥65 age category.
+Q339,F57,development,technical,"Can you retrieve the annual event rate ratio versus placebo for the older-adult cohort, defined here as age 65 or above?"
+Q340,F57,development,plain,What was the yearly attack comparison for people who were at least 65?
+Q341,F57,development,plain,Could you isolate the people 65 and older? I need the number comparing how often that group had flare-ups.
+Q342,F57,development,plain,I am looking for the rate of attacks on the study drug compared with placebo just for those aged 65 or over. Is that number in these records?
+Q343,F58,train,technical,What published point estimate and 95% CI quantify the between-arm difference in lung function measured by FEV1 at week 52?
+Q344,F58,train,technical,"Extract the change in forced expiratory volume in one second versus placebo for the full trial at one year, with its interval."
+Q345,F58,train,technical,Which entry gives the trial-wide 52-week FEV1 difference between groups and its confidence limits?
+Q346,F58,train,plain,What was the overall difference after a year in how much air people could blow out in the first second? What range did the study give?
+Q347,F58,train,plain,"Can you find the one-year comparison of the amount of air exhaled in one second, with the uncertainty around it, for the full group?"
+Q348,F58,train,plain,"I want the first-second breathing test result for everyone at one year. How far apart were the groups on that test, and what range was reported?"
+Q349,F59,test,technical,What were the two full-population analysis denominators used for the overall label's AAER comparison?
+Q350,F59,test,technical,Report the NAVIGATOR sample size by arm for the full-cohort rate ratio of 0.44.
+Q351,F59,test,technical,Extract the treatment and comparator analysis counts across all eosinophil strata in the label's annual exacerbation rate table.
+Q352,F59,test,plain,How many people on each side were included in the label’s comparison of yearly attacks for everyone?
+Q353,F59,test,plain,I’m labeling the full-study number 0.44. What is the total number of people in each group behind that comparison?
+Q354,F59,test,plain,"Can you find the group sizes behind the label’s yearly attack comparison when everyone is included, whatever their starting count?"
+Q355,F60,train,technical,What formal interaction test assesses whether the annualized exacerbation rate ratio differs by baseline eosinophil stratum? Report its p-value.
+Q356,F60,train,technical,Provide the published treatment-by-eosinophil subgroup interaction p-value for the AAER analysis.
+Q357,F60,train,technical,Can you locate a formal significance test comparing the rate ratios across mutually exclusive baseline eosinophil groups?
+Q358,F60,train,plain,Did the researchers test whether the yearly attack comparison changed between starting blood count groups? I need the number from that test.
+Q359,F60,train,plain,I want the result of a direct test of whether the rate comparison differed across separate blood count groups. Can you find the test’s p-value?
+Q360,F60,train,plain,Please look for the study’s own test of whether the difference between drug and placebo depended on starting blood eosinophils. What number did it report for that test?
